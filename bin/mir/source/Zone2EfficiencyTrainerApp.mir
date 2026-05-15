@@ -33,7 +33,7 @@ _Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrain
     }
     [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc"; @line = 28; @symbol_functiondef = [getInitialView,28,13,27]; ]
     function getInitialView() {
-_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_28_30_32_4_start:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_28_30_31_4_start:
 [ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" 29 8 ]
         symbol [ Zone2EfficiencyTrainerView %tmp.4 29 20 46 ];
         %tmp.4 = getv ? :Zone2EfficiencyTrainerView;
@@ -41,52 +41,37 @@ _Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrain
         symbol [ mView ? 29 8 13 ];
         putv self :mView %tmp.1;
 [ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" 30 8 ]
-        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_28_30_32_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_28_30_32_4_stop" ]
-        %delegate.1 = local;
-        symbol [ delegate %delegate.1 30 12 20 ];
-        symbol [ Zone2EfficiencyTrainerDelegate %tmp.8 30 27 57 ];
-        %tmp.8 = getv ? :Zone2EfficiencyTrainerDelegate;
-        symbol [ mView %tmp.10 30 58 63 ];
-        %tmp.10 = getv ? :mView;
-        %tmp.5 = newc %tmp.8 (%tmp.10);
-        lputv %delegate.1 %tmp.5;
-        symbol [ delegate %delegate.1 30 12 20 ];
-[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" 31 8 ]
-        %tmp.11 = newa 2;
-        symbol [ mView %tmp.13 31 16 21 ];
-        %tmp.13 = getv ? :mView;
-        %tmp.14 = dup %tmp.11;
-        %tmp.15 = aputv %tmp.14 0 %tmp.13;
-        %tmp.16 = lgetv %delegate.1;
-        symbol [ delegate %tmp.16 31 23 31 ];
-        %tmp.17 = dup %tmp.15;
-        %tmp.18 = aputv %tmp.17 1 %tmp.16;
-        ret %tmp.18;
-_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_28_30_32_4_stop:
+        %tmp.5 = newa 1;
+        symbol [ mView %tmp.7 30 16 21 ];
+        %tmp.7 = getv ? :mView;
+        %tmp.8 = dup %tmp.5;
+        %tmp.9 = aputv %tmp.8 0 %tmp.7;
+        ret %tmp.9;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_28_30_31_4_stop:
     }
-    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc"; @line = 36; @symbol_functiondef = [onSettingsChanged,36,13,30]; ]
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc"; @line = 35; @symbol_functiondef = [onSettingsChanged,35,13,30]; ]
     function onSettingsChanged() {
-_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_36_33_40_4_start:
-[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" 37 8 ]
-_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_37_8_39_8_if_stmt:
-        symbol [ mView %tmp.2 37 12 17 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_35_33_39_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" 36 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_36_8_38_8_if_stmt:
+        symbol [ mView %tmp.2 36 12 17 ];
         %tmp.2 = getv ? :mView;
         %tmp.3 = null;
         %tmp.4 = ne %tmp.2 %tmp.3;
-        bf %tmp.4 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_37_8_39_8_if_end;
-_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_37_8_39_8_if_true:
-_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_37_27_39_8_start:
-[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" 38 12 ]
-        symbol [ mView %tmp.6 38 12 17 ];
+        bf %tmp.4 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_36_8_38_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_36_8_38_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_36_27_38_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" 37 12 ]
+        symbol [ mView %tmp.6 37 12 17 ];
         %tmp.6 = getv ? :mView;
         %tmp.7 = as %tmp.6 { (!Null) };
-        symbol [ loadSettings %tmp.8 38 18 30 ];
+        symbol [ loadSettings %tmp.8 37 18 30 ];
         %tmp.8 = getv function %tmp.7 :loadSettings;
         invoke %tmp.7 %tmp.8();
-_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_37_27_39_8_stop:
-        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_37_8_39_8_if_end;
-_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_37_8_39_8_if_end:
-_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_36_33_40_4_stop:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_36_27_38_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_36_8_38_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_36_8_38_8_if_end:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerApp_mc_35_33_39_4_stop:
     }
 }
 [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc"; @line = 6; ]
