@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<resources>
+    <!-- Lower HR boundary for Zone 2 (bpm) — default 130 -->
+    <property id="zone2Low" type="number">130</property>
+
+    <!-- Upper HR boundary for Zone 2 (bpm) — default 145 -->
+    <property id="zone2High" type="number">145</property>
+
+    <!-- Target pace in seconds per mile — default 540 (9:00/mi) -->
+    <property id="targetPace" type="number">540</property>
+</resources>

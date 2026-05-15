@@ -1,0 +1,17 @@
+# Zone 2 Efficiency Trainer - Build Configuration
+# Build with: connectiq / monkeyc CLI tools targeting fenix5x
+#
+# Usage (SDK command-line):
+#   monkeyc -d fenix5x -f monkey.jungle -o bin/Zone2EfficiencyTrainer.prg \
+#           -y developer_key.der
+#
+# Or via Garmin's VS Code / Eclipse plugin with this file as the project root.
+
+project.manifest = manifest.xml
+
+# Source and resource paths apply to all devices (base)
+base.sourcePath   = source
+base.resourcePath = resources
+
+# Optimisation level: 0 = debug, 3 = release
+# base.optimization = 3

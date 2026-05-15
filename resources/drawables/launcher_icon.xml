@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<!--
+    Launcher icon resource definition.
+    Place a 70x70 px PNG named "launcher_icon.png" in this folder,
+    then re-add launcherIcon="@Drawables.launcher_icon" to manifest.xml.
+-->
+<resources>
+    <bitmap id="launcher_icon" filename="launcher_icon.png"/>
+</resources>

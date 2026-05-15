@@ -1,0 +1,1967 @@
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 12; @symbol_usingdef<0> = [Toybox,12,6,12]; @symbol_usingdef<1> = [WatchUi,12,13,20]; @symbol_usingAlias = [Ui,12,28,30]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 13; @symbol_usingdef<0> = [Toybox,13,6,12]; @symbol_usingdef<1> = [Graphics,13,13,21]; @symbol_usingAlias = [Gfx,13,28,31]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 14; @symbol_usingdef<0> = [Toybox,14,6,12]; @symbol_usingdef<1> = [Activity,14,13,21]; @symbol_usingAlias = [Activity,14,28,36]; ]
+using Toybox.Activity as :Activity;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 15; @symbol_usingdef<0> = [Toybox,15,6,12]; @symbol_usingdef<1> = [Application,15,13,24]; @symbol_usingAlias = [App,15,28,31]; ]
+using Toybox.Application as :App;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 18; @position = 6; @symbol_constdef = [ADVICE_SLOW_DOWN,18,6,22]; ]
+const ADVICE_SLOW_DOWN = 0;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 19; @position = 6; @symbol_constdef = [ADVICE_SPEED_UP,19,6,21]; ]
+const ADVICE_SPEED_UP = 1;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 20; @position = 6; @symbol_constdef = [ADVICE_CADENCE_LOW,20,6,24]; ]
+const ADVICE_CADENCE_LOW = 2;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 21; @position = 6; @symbol_constdef = [ADVICE_GOOD_FORM,21,6,22]; ]
+const ADVICE_GOOD_FORM = 3;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 22; @position = 6; @symbol_constdef = [ADVICE_MAINTAIN,22,6,21]; ]
+const ADVICE_MAINTAIN = 4;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 25; @position = 6; @symbol_constdef = [COLOR_ALERT_RED,25,6,21]; ]
+const COLOR_ALERT_RED = 0xFF4444;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 26; @position = 6; @symbol_constdef = [COLOR_GOOD_GREEN,26,6,22]; ]
+const COLOR_GOOD_GREEN = 0x44FF44;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 27; @position = 6; @symbol_constdef = [COLOR_WARN_YELLOW,27,6,23]; ]
+const COLOR_WARN_YELLOW = 0xFFFF44;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 28; @position = 6; @symbol_constdef = [COLOR_DIVIDER_GRAY,28,6,24]; ]
+const COLOR_DIVIDER_GRAY = 0x404040;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 31; @position = 6; @symbol_constdef = [HR_LABEL_Y,31,6,16]; ]
+const HR_LABEL_Y = 20;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 32; @position = 6; @symbol_constdef = [HR_VALUE_Y,32,6,16]; ]
+const HR_VALUE_Y = 42;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 33; @position = 6; @symbol_constdef = [DIVIDER_1_Y,33,6,17]; ]
+const DIVIDER_1_Y = 85;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 34; @position = 6; @symbol_constdef = [PACE_LABEL_Y,34,6,18]; ]
+const PACE_LABEL_Y = 92;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 35; @position = 6; @symbol_constdef = [PACE_VALUE_Y,35,6,18]; ]
+const PACE_VALUE_Y = 108;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 36; @position = 6; @symbol_constdef = [DIVIDER_2_Y,36,6,17]; ]
+const DIVIDER_2_Y = 140;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 37; @position = 6; @symbol_constdef = [EFF_LABEL_Y,37,6,17]; ]
+const EFF_LABEL_Y = 145;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 38; @position = 6; @symbol_constdef = [EFF_BAR_Y,38,6,15]; ]
+const EFF_BAR_Y = 163;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 39; @position = 6; @symbol_constdef = [EFF_BAR_H,39,6,15]; ]
+const EFF_BAR_H = 10;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 40; @position = 6; @symbol_constdef = [EFF_BAR_MAX_W,40,6,19]; ]
+const EFF_BAR_MAX_W = 180;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 41; @position = 6; @symbol_constdef = [DIVIDER_3_Y,41,6,17]; ]
+const DIVIDER_3_Y = 180;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 42; @position = 6; @symbol_constdef = [ADVICE_Y,42,6,14]; ]
+const ADVICE_Y = 188;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 45; @symbol_classdef = [Zone2EfficiencyTrainerView,45,6,32]; @symbol_extends<0> = [Ui,45,41,43]; @symbol_extends<1> = [DataField,45,44,53]; ]
+class Zone2EfficiencyTrainerView extends Ui.DataField {
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 45; ]
+    <init> {
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 45; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 48; @position = 15; @symbol_vardef = [mHeartRate,48,15,25]; ]
+    protected
+    var mHeartRate;
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 49; @position = 15; @symbol_vardef = [mPaceSecs,49,15,24]; ]
+    protected
+    var mPaceSecs;
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 50; @position = 15; @symbol_vardef = [mCadence,50,15,23]; ]
+    protected
+    var mCadence;
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 53; @position = 15; @symbol_vardef = [mEfficiency,53,15,26]; ]
+    protected
+    var mEfficiency;
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 54; @position = 15; @symbol_vardef = [mAdviceState,54,15,27]; ]
+    protected
+    var mAdviceState;
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 55; @position = 15; @symbol_vardef = [mAdviceColor,55,15,27]; ]
+    protected
+    var mAdviceColor;
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 58; @position = 15; @symbol_vardef = [mZone2Low,58,15,24]; ]
+    protected
+    var mZone2Low;
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 59; @position = 15; @symbol_vardef = [mZone2High,59,15,25]; ]
+    protected
+    var mZone2High;
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 60; @position = 15; @symbol_vardef = [mTargetPace,60,15,26]; ]
+    protected
+    var mTargetPace;
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 63; @symbol_functiondef = [initialize,63,13,23]; ]
+    function initialize() as Void {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_63_26_77_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 64 8 ]
+        symbol [ DataField %tmp.2 64 8 17 ];
+        %tmp.2 = getv ? :DataField;
+        symbol [ initialize %tmp.3 64 18 28 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 66 8 ]
+        %tmp.4 = null;
+        symbol [ mHeartRate ? 66 8 18 ];
+        putv self :mHeartRate %tmp.4;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 67 8 ]
+        %tmp.5 = null;
+        symbol [ mPaceSecs ? 67 8 17 ];
+        putv self :mPaceSecs %tmp.5;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 68 8 ]
+        %tmp.6 = null;
+        symbol [ mCadence ? 68 8 16 ];
+        putv self :mCadence %tmp.6;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 69 8 ]
+        %tmp.7 = 0;
+        symbol [ mEfficiency ? 69 8 19 ];
+        putv self :mEfficiency %tmp.7;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 70 8 ]
+        symbol [ ADVICE_MAINTAIN %tmp.9 70 23 38 ];
+        %tmp.9 = getv ? :ADVICE_MAINTAIN;
+        symbol [ mAdviceState ? 70 8 20 ];
+        putv self :mAdviceState %tmp.9;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 71 8 ]
+        symbol [ Gfx %tmp.10 71 23 26 ];
+        %tmp.10 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.11 71 27 38 ];
+        %tmp.11 = getv %tmp.10 :COLOR_WHITE;
+        symbol [ mAdviceColor ? 71 8 20 ];
+        putv self :mAdviceColor %tmp.11;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 72 8 ]
+        %tmp.12 = 130;
+        symbol [ mZone2Low ? 72 8 17 ];
+        putv self :mZone2Low %tmp.12;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 73 8 ]
+        %tmp.13 = 145;
+        symbol [ mZone2High ? 73 8 18 ];
+        putv self :mZone2High %tmp.13;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 74 8 ]
+        %tmp.14 = 540;
+        symbol [ mTargetPace ? 74 8 19 ];
+        putv self :mTargetPace %tmp.14;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 76 8 ]
+        %tmp.15 = self;
+        symbol [ loadSettings %tmp.16 76 8 20 ];
+        %tmp.16 = getv function %tmp.15 :loadSettings;
+        invoke %tmp.15 %tmp.16();
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_63_26_77_4_stop:
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 84; @symbol_functiondef = [loadSettings,84,13,25]; ]
+    function loadSettings() {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_84_28_99_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 85 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_84_28_99_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_84_28_99_4_stop" ]
+        %low.1 = local;
+        symbol [ low %low.1 85 12 15 ];
+        symbol [ App %tmp.1 85 18 21 ];
+        %tmp.1 = getm $.Toybox.Application;
+        symbol [ Properties %tmp.2 85 22 32 ];
+        %tmp.2 = getv %tmp.1 :Properties;
+        symbol [ getValue %tmp.3 85 33 41 ];
+        %tmp.3 = getv function %tmp.2 :getValue;
+        %tmp.4 = "zone2Low";
+        %tmp.5 = invoke %tmp.2 %tmp.3(%tmp.4);
+        lputv %low.1 %tmp.5;
+        symbol [ low %low.1 85 12 15 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 86 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_86_8_86_44_if_stmt:
+        %tmp.6 = lgetv %low.1;
+        symbol [ low %tmp.6 86 12 15 ];
+        %tmp.7 = null;
+        %tmp.8 = ne %tmp.6 %tmp.7;
+        bf %tmp.8 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_86_8_86_44_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_86_8_86_44_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_86_25_86_44_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 86 27 ]
+        %tmp.9 = lgetv %low.1;
+        symbol [ low %tmp.9 86 39 42 ];
+        %tmp.10 = as %tmp.9 { (!Null) };
+        symbol [ mZone2Low ? 86 27 36 ];
+        putv self :mZone2Low %tmp.10;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_86_25_86_44_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_86_8_86_44_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_86_8_86_44_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 88 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_84_28_99_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_84_28_99_4_stop" ]
+        %high.2 = local;
+        symbol [ high %high.2 88 12 16 ];
+        symbol [ App %tmp.11 88 19 22 ];
+        %tmp.11 = getm $.Toybox.Application;
+        symbol [ Properties %tmp.12 88 23 33 ];
+        %tmp.12 = getv %tmp.11 :Properties;
+        symbol [ getValue %tmp.13 88 34 42 ];
+        %tmp.13 = getv function %tmp.12 :getValue;
+        %tmp.14 = "zone2High";
+        %tmp.15 = invoke %tmp.12 %tmp.13(%tmp.14);
+        lputv %high.2 %tmp.15;
+        symbol [ high %high.2 88 12 16 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 89 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_89_8_89_47_if_stmt:
+        %tmp.16 = lgetv %high.2;
+        symbol [ high %tmp.16 89 12 16 ];
+        %tmp.17 = null;
+        %tmp.18 = ne %tmp.16 %tmp.17;
+        bf %tmp.18 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_89_8_89_47_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_89_8_89_47_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_89_26_89_47_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 89 28 ]
+        %tmp.19 = lgetv %high.2;
+        symbol [ high %tmp.19 89 41 45 ];
+        %tmp.20 = as %tmp.19 { (!Null) };
+        symbol [ mZone2High ? 89 28 38 ];
+        putv self :mZone2High %tmp.20;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_89_26_89_47_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_89_8_89_47_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_89_8_89_47_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 92 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_92_8_95_8_if_stmt:
+        symbol [ mZone2Low %tmp.22 92 12 21 ];
+        %tmp.22 = getv ? :mZone2Low;
+        symbol [ mZone2High %tmp.24 92 25 35 ];
+        %tmp.24 = getv ? :mZone2High;
+        %tmp.25 = gte %tmp.22 %tmp.24;
+        bf %tmp.25 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_92_8_95_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_92_8_95_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_92_37_95_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 93 12 ]
+        %tmp.26 = 130;
+        symbol [ mZone2Low ? 93 12 21 ];
+        putv self :mZone2Low %tmp.26;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 94 12 ]
+        %tmp.27 = 145;
+        symbol [ mZone2High ? 94 12 22 ];
+        putv self :mZone2High %tmp.27;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_92_37_95_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_92_8_95_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_92_8_95_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 97 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_84_28_99_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_84_28_99_4_stop" ]
+        %pace.3 = local;
+        symbol [ pace %pace.3 97 12 16 ];
+        symbol [ App %tmp.28 97 19 22 ];
+        %tmp.28 = getm $.Toybox.Application;
+        symbol [ Properties %tmp.29 97 23 33 ];
+        %tmp.29 = getv %tmp.28 :Properties;
+        symbol [ getValue %tmp.30 97 34 42 ];
+        %tmp.30 = getv function %tmp.29 :getValue;
+        %tmp.31 = "targetPace";
+        %tmp.32 = invoke %tmp.29 %tmp.30(%tmp.31);
+        lputv %pace.3 %tmp.32;
+        symbol [ pace %pace.3 97 12 16 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 98 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_8_98_60_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_12_98_35_begin:
+        %tmp.33 = lgetv %pace.3;
+        symbol [ pace %tmp.33 98 12 16 ];
+        %tmp.34 = null;
+        %tmp.35 = ne %tmp.33 %tmp.34;
+        bf %tmp.35 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_8_98_60_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_28_98_35_true:
+        %tmp.36 = lgetv %pace.3;
+        symbol [ pace %tmp.36 98 28 32 ];
+        %tmp.37 = as %tmp.36 { (!Null) };
+        %tmp.38 = 0;
+        %tmp.39 = gt %tmp.37 %tmp.38;
+        push %tmp.39;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_28_98_35_end:
+        %tmp.40 = phi [%tmp.35 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_12_98_35_begin] [%tmp.39 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_28_98_35_true] [%tmp.40 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_28_98_35_end];
+        bf %tmp.40 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_8_98_60_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_8_98_60_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_38_98_60_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 98 40 ]
+        %tmp.41 = lgetv %pace.3;
+        symbol [ pace %tmp.41 98 54 58 ];
+        %tmp.42 = as %tmp.41 { (!Null) };
+        symbol [ mTargetPace ? 98 40 51 ];
+        putv self :mTargetPace %tmp.42;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_38_98_60_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_8_98_60_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_98_8_98_60_if_end:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_84_28_99_4_stop:
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 107; @symbol_functiondef = [compute,107,13,20]; @symbol_param<0> = [info,107,21,25]; ]
+    function compute(info) {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_107_27_135_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 108 8 ]
+        %tmp.1 = self;
+        symbol [ loadSettings %tmp.2 108 8 20 ];
+        %tmp.2 = getv function %tmp.1 :loadSettings;
+        invoke %tmp.1 %tmp.2();
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 111 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_8_115_8_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_12_111_60_begin:
+        %tmp.3 = lgetv %info;
+        symbol [ info %tmp.3 111 13 17 ];
+        %tmp.5 = const :heartRate;
+        symbol [ heartRate %tmp.5 111 23 32 const ];
+        %tmp.6 = canhazplz %tmp.3 %tmp.5;
+        bf %tmp.6 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_8_115_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_37_111_60_true:
+        %tmp.7 = lgetv %info;
+        symbol [ info %tmp.7 111 38 42 ];
+        %tmp.8 = as %tmp.7 { (interface { var heartRate; }) };
+        symbol [ heartRate %tmp.9 111 43 52 ];
+        %tmp.9 = getv %tmp.8 :heartRate;
+        %tmp.10 = null;
+        %tmp.11 = ne %tmp.9 %tmp.10;
+        push %tmp.11;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_37_111_60_end:
+        %tmp.12 = phi [%tmp.6 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_12_111_60_begin] [%tmp.11 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_37_111_60_true] [%tmp.12 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_37_111_60_end];
+        bf %tmp.12 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_8_115_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_8_115_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_63_113_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 112 12 ]
+        %tmp.13 = lgetv %info;
+        symbol [ info %tmp.13 112 25 29 ];
+        %tmp.14 = as %tmp.13 { (interface { var heartRate; }) };
+        symbol [ heartRate %tmp.15 112 30 39 ];
+        %tmp.15 = getv %tmp.14 :heartRate;
+        symbol [ mHeartRate ? 112 12 22 ];
+        putv self :mHeartRate %tmp.15;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_63_113_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_8_115_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_8_115_8_if_else_false:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_113_15_115_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 114 12 ]
+        %tmp.16 = null;
+        symbol [ mHeartRate ? 114 12 22 ];
+        putv self :mHeartRate %tmp.16;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_113_15_115_8_stop:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_111_8_115_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 118 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_8_124_8_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_12_120_36_begin:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_12_119_38_begin:
+        %tmp.17 = lgetv %info;
+        symbol [ info %tmp.17 118 13 17 ];
+        %tmp.19 = const :currentSpeed;
+        symbol [ currentSpeed %tmp.19 118 23 35 const ];
+        %tmp.20 = canhazplz %tmp.17 %tmp.19;
+        bf %tmp.20 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_8_124_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_119_12_119_38_true:
+        %tmp.21 = lgetv %info;
+        symbol [ info %tmp.21 119 13 17 ];
+        %tmp.22 = as %tmp.21 { (interface { var currentSpeed; }) };
+        symbol [ currentSpeed %tmp.23 119 18 30 ];
+        %tmp.23 = getv %tmp.22 :currentSpeed;
+        %tmp.24 = null;
+        %tmp.25 = ne %tmp.23 %tmp.24;
+        push %tmp.25;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_119_12_119_38_end:
+        %tmp.26 = phi [%tmp.20 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_12_119_38_begin] [%tmp.25 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_119_12_119_38_true] [%tmp.26 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_119_12_119_38_end];
+        bf %tmp.26 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_8_124_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_120_12_120_36_true:
+        %tmp.27 = lgetv %info;
+        symbol [ info %tmp.27 120 13 17 ];
+        %tmp.28 = as %tmp.27 { (interface { var currentSpeed; }) };
+        symbol [ currentSpeed %tmp.29 120 18 30 ];
+        %tmp.29 = getv %tmp.28 :currentSpeed;
+        %tmp.30 = 0.0;
+        %tmp.31 = gt %tmp.29 %tmp.30;
+        push %tmp.31;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_120_12_120_36_end:
+        %tmp.32 = phi [%tmp.26 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_12_120_36_begin] [%tmp.31 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_120_12_120_36_true] [%tmp.32 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_120_12_120_36_end];
+        bf %tmp.32 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_8_124_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_8_124_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_120_39_122_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 121 12 ]
+        %tmp.33 = 1609.344;
+        %tmp.34 = lgetv %info;
+        symbol [ info %tmp.34 121 36 40 ];
+        %tmp.35 = as %tmp.34 { (interface { var currentSpeed; }) };
+        symbol [ currentSpeed %tmp.36 121 41 53 ];
+        %tmp.36 = getv %tmp.35 :currentSpeed;
+        symbol [ toFloat %tmp.37 121 54 61 ];
+        %tmp.37 = getv function %tmp.36 :toFloat;
+        %tmp.38 = invoke %tmp.36 %tmp.37();
+        %tmp.39 = div %tmp.33 %tmp.38;
+        symbol [ toNumber %tmp.40 121 65 73 ];
+        %tmp.40 = getv function %tmp.39 :toNumber;
+        %tmp.41 = invoke %tmp.39 %tmp.40();
+        symbol [ mPaceSecs ? 121 12 21 ];
+        putv self :mPaceSecs %tmp.41;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_120_39_122_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_8_124_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_8_124_8_if_else_false:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_122_15_124_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 123 12 ]
+        %tmp.42 = null;
+        symbol [ mPaceSecs ? 123 12 21 ];
+        putv self :mPaceSecs %tmp.42;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_122_15_124_8_stop:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_118_8_124_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 127 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_8_131_8_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_12_127_70_begin:
+        %tmp.43 = lgetv %info;
+        symbol [ info %tmp.43 127 13 17 ];
+        %tmp.45 = const :currentCadence;
+        symbol [ currentCadence %tmp.45 127 23 37 const ];
+        %tmp.46 = canhazplz %tmp.43 %tmp.45;
+        bf %tmp.46 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_8_131_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_42_127_70_true:
+        %tmp.47 = lgetv %info;
+        symbol [ info %tmp.47 127 43 47 ];
+        %tmp.48 = as %tmp.47 { (interface { var currentCadence; }) };
+        symbol [ currentCadence %tmp.49 127 48 62 ];
+        %tmp.49 = getv %tmp.48 :currentCadence;
+        %tmp.50 = null;
+        %tmp.51 = ne %tmp.49 %tmp.50;
+        push %tmp.51;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_42_127_70_end:
+        %tmp.52 = phi [%tmp.46 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_12_127_70_begin] [%tmp.51 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_42_127_70_true] [%tmp.52 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_42_127_70_end];
+        bf %tmp.52 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_8_131_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_8_131_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_73_129_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 128 12 ]
+        %tmp.53 = lgetv %info;
+        symbol [ info %tmp.53 128 23 27 ];
+        %tmp.54 = as %tmp.53 { (interface { var currentCadence; }) };
+        symbol [ currentCadence %tmp.55 128 28 42 ];
+        %tmp.55 = getv %tmp.54 :currentCadence;
+        symbol [ mCadence ? 128 12 20 ];
+        putv self :mCadence %tmp.55;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_73_129_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_8_131_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_8_131_8_if_else_false:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_129_15_131_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 130 12 ]
+        %tmp.56 = null;
+        symbol [ mCadence ? 130 12 20 ];
+        putv self :mCadence %tmp.56;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_129_15_131_8_stop:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_127_8_131_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 133 8 ]
+        %tmp.57 = self;
+        symbol [ _updateAdvice %tmp.58 133 8 21 ];
+        %tmp.58 = getv function %tmp.57 :_updateAdvice;
+        invoke %tmp.57 %tmp.58();
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 134 8 ]
+        %tmp.59 = self;
+        symbol [ _updateEfficiency %tmp.60 134 8 25 ];
+        %tmp.60 = getv function %tmp.59 :_updateEfficiency;
+        invoke %tmp.59 %tmp.60();
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_107_27_135_4_stop:
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 147; @symbol_functiondef = [_updateAdvice,147,20,33]; ]
+    protected
+    function _updateAdvice() {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_147_36_179_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 148 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_147_36_179_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_147_36_179_4_stop" ]
+        %hr.1 = local;
+        symbol [ hr %hr.1 148 12 14 ];
+        symbol [ mHeartRate %tmp.2 148 18 28 ];
+        %tmp.2 = getv ? :mHeartRate;
+        lputv %hr.1 %tmp.2;
+        symbol [ hr %hr.1 148 12 14 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 149 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_147_36_179_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_147_36_179_4_stop" ]
+        %cad.2 = local;
+        symbol [ cad %cad.2 149 12 15 ];
+        symbol [ mCadence %tmp.4 149 18 26 ];
+        %tmp.4 = getv ? :mCadence;
+        lputv %cad.2 %tmp.4;
+        symbol [ cad %cad.2 149 12 15 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 151 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_8_155_8_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_12_151_31_begin:
+        %tmp.5 = lgetv %hr.1;
+        symbol [ hr %tmp.5 151 12 14 ];
+        %tmp.6 = null;
+        %tmp.7 = ne %tmp.5 %tmp.6;
+        bf %tmp.7 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_8_155_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_26_151_31_true:
+        %tmp.8 = lgetv %hr.1;
+        symbol [ hr %tmp.8 151 26 28 ];
+        %tmp.9 = as %tmp.8 { (!Null) };
+        symbol [ mZone2High %tmp.11 151 31 41 ];
+        %tmp.11 = getv ? :mZone2High;
+        %tmp.12 = gt %tmp.9 %tmp.11;
+        push %tmp.12;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_26_151_31_end:
+        %tmp.13 = phi [%tmp.7 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_12_151_31_begin] [%tmp.12 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_26_151_31_true] [%tmp.13 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_26_151_31_end];
+        bf %tmp.13 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_8_155_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_8_155_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_43_155_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 152 12 ]
+        symbol [ ADVICE_SLOW_DOWN %tmp.15 152 27 43 ];
+        %tmp.15 = getv ? :ADVICE_SLOW_DOWN;
+        symbol [ mAdviceState ? 152 12 24 ];
+        putv self :mAdviceState %tmp.15;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 153 12 ]
+        symbol [ COLOR_ALERT_RED %tmp.17 153 27 42 ];
+        %tmp.17 = getv ? :COLOR_ALERT_RED;
+        symbol [ mAdviceColor ? 153 12 24 ];
+        putv self :mAdviceColor %tmp.17;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 154 12 ]
+        ret ?;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_43_155_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_8_155_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_151_8_155_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 157 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_8_161_8_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_12_157_57_begin:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_12_157_31_begin:
+        %tmp.18 = lgetv %hr.1;
+        symbol [ hr %tmp.18 157 12 14 ];
+        %tmp.19 = null;
+        %tmp.20 = ne %tmp.18 %tmp.19;
+        bf %tmp.20 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_8_161_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_26_157_31_true:
+        %tmp.21 = lgetv %hr.1;
+        symbol [ hr %tmp.21 157 26 28 ];
+        %tmp.22 = as %tmp.21 { (!Null) };
+        symbol [ mZone2Low %tmp.24 157 31 40 ];
+        %tmp.24 = getv ? :mZone2Low;
+        %tmp.25 = lt %tmp.22 %tmp.24;
+        push %tmp.25;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_26_157_31_end:
+        %tmp.26 = phi [%tmp.20 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_12_157_31_begin] [%tmp.25 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_26_157_31_true] [%tmp.26 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_26_157_31_end];
+        bf %tmp.26 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_8_161_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_44_157_57_true:
+        symbol [ mPaceSecs %tmp.28 157 44 53 ];
+        %tmp.28 = getv ? :mPaceSecs;
+        %tmp.29 = null;
+        %tmp.30 = ne %tmp.28 %tmp.29;
+        push %tmp.30;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_44_157_57_end:
+        %tmp.31 = phi [%tmp.26 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_12_157_57_begin] [%tmp.30 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_44_157_57_true] [%tmp.31 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_44_157_57_end];
+        bf %tmp.31 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_8_161_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_8_161_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_63_161_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 158 12 ]
+        symbol [ ADVICE_SPEED_UP %tmp.33 158 27 42 ];
+        %tmp.33 = getv ? :ADVICE_SPEED_UP;
+        symbol [ mAdviceState ? 158 12 24 ];
+        putv self :mAdviceState %tmp.33;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 159 12 ]
+        symbol [ COLOR_GOOD_GREEN %tmp.35 159 27 43 ];
+        %tmp.35 = getv ? :COLOR_GOOD_GREEN;
+        symbol [ mAdviceColor ? 159 12 24 ];
+        putv self :mAdviceColor %tmp.35;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 160 12 ]
+        ret ?;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_63_161_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_8_161_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_157_8_161_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 163 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_8_168_8_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_12_164_33_begin:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_12_164_19_begin:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_12_163_51_begin:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_12_163_32_begin:
+        %tmp.36 = lgetv %hr.1;
+        symbol [ hr %tmp.36 163 12 14 ];
+        %tmp.37 = null;
+        %tmp.38 = ne %tmp.36 %tmp.37;
+        bf %tmp.38 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_8_168_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_26_163_32_true:
+        %tmp.39 = lgetv %hr.1;
+        symbol [ hr %tmp.39 163 26 28 ];
+        %tmp.40 = as %tmp.39 { (!Null) };
+        symbol [ mZone2Low %tmp.42 163 32 41 ];
+        %tmp.42 = getv ? :mZone2Low;
+        %tmp.43 = gte %tmp.40 %tmp.42;
+        push %tmp.43;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_26_163_32_end:
+        %tmp.44 = phi [%tmp.38 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_12_163_32_begin] [%tmp.43 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_26_163_32_true] [%tmp.44 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_26_163_32_end];
+        bf %tmp.44 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_8_168_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_45_163_51_true:
+        %tmp.45 = lgetv %hr.1;
+        symbol [ hr %tmp.45 163 45 47 ];
+        %tmp.46 = as %tmp.45 { (!Null) };
+        symbol [ mZone2High %tmp.48 163 51 61 ];
+        %tmp.48 = getv ? :mZone2High;
+        %tmp.49 = lte %tmp.46 %tmp.48;
+        push %tmp.49;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_45_163_51_end:
+        %tmp.50 = phi [%tmp.44 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_12_163_51_begin] [%tmp.49 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_45_163_51_true] [%tmp.50 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_45_163_51_end];
+        bf %tmp.50 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_8_168_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_164_12_164_19_true:
+        %tmp.51 = lgetv %cad.2;
+        symbol [ cad %tmp.51 164 12 15 ];
+        %tmp.52 = null;
+        %tmp.53 = ne %tmp.51 %tmp.52;
+        push %tmp.53;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_164_12_164_19_end:
+        %tmp.54 = phi [%tmp.50 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_12_164_19_begin] [%tmp.53 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_164_12_164_19_true] [%tmp.54 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_164_12_164_19_end];
+        bf %tmp.54 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_8_168_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_164_27_164_33_true:
+        %tmp.55 = lgetv %cad.2;
+        symbol [ cad %tmp.55 164 27 30 ];
+        %tmp.56 = as %tmp.55 { (!Null) };
+        %tmp.57 = 170;
+        %tmp.58 = lt %tmp.56 %tmp.57;
+        push %tmp.58;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_164_27_164_33_end:
+        %tmp.59 = phi [%tmp.54 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_12_164_33_begin] [%tmp.58 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_164_27_164_33_true] [%tmp.59 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_164_27_164_33_end];
+        bf %tmp.59 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_8_168_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_8_168_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_164_38_168_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 165 12 ]
+        symbol [ ADVICE_CADENCE_LOW %tmp.61 165 27 45 ];
+        %tmp.61 = getv ? :ADVICE_CADENCE_LOW;
+        symbol [ mAdviceState ? 165 12 24 ];
+        putv self :mAdviceState %tmp.61;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 166 12 ]
+        symbol [ COLOR_WARN_YELLOW %tmp.63 166 27 44 ];
+        %tmp.63 = getv ? :COLOR_WARN_YELLOW;
+        symbol [ mAdviceColor ? 166 12 24 ];
+        putv self :mAdviceColor %tmp.63;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 167 12 ]
+        ret ?;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_164_38_168_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_8_168_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_163_8_168_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 170 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_8_175_8_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_12_171_34_begin:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_12_171_19_begin:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_12_170_51_begin:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_12_170_32_begin:
+        %tmp.64 = lgetv %hr.1;
+        symbol [ hr %tmp.64 170 12 14 ];
+        %tmp.65 = null;
+        %tmp.66 = ne %tmp.64 %tmp.65;
+        bf %tmp.66 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_8_175_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_26_170_32_true:
+        %tmp.67 = lgetv %hr.1;
+        symbol [ hr %tmp.67 170 26 28 ];
+        %tmp.68 = as %tmp.67 { (!Null) };
+        symbol [ mZone2Low %tmp.70 170 32 41 ];
+        %tmp.70 = getv ? :mZone2Low;
+        %tmp.71 = gte %tmp.68 %tmp.70;
+        push %tmp.71;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_26_170_32_end:
+        %tmp.72 = phi [%tmp.66 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_12_170_32_begin] [%tmp.71 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_26_170_32_true] [%tmp.72 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_26_170_32_end];
+        bf %tmp.72 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_8_175_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_45_170_51_true:
+        %tmp.73 = lgetv %hr.1;
+        symbol [ hr %tmp.73 170 45 47 ];
+        %tmp.74 = as %tmp.73 { (!Null) };
+        symbol [ mZone2High %tmp.76 170 51 61 ];
+        %tmp.76 = getv ? :mZone2High;
+        %tmp.77 = lte %tmp.74 %tmp.76;
+        push %tmp.77;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_45_170_51_end:
+        %tmp.78 = phi [%tmp.72 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_12_170_51_begin] [%tmp.77 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_45_170_51_true] [%tmp.78 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_45_170_51_end];
+        bf %tmp.78 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_8_175_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_171_12_171_19_true:
+        %tmp.79 = lgetv %cad.2;
+        symbol [ cad %tmp.79 171 12 15 ];
+        %tmp.80 = null;
+        %tmp.81 = ne %tmp.79 %tmp.80;
+        push %tmp.81;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_171_12_171_19_end:
+        %tmp.82 = phi [%tmp.78 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_12_171_19_begin] [%tmp.81 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_171_12_171_19_true] [%tmp.82 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_171_12_171_19_end];
+        bf %tmp.82 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_8_175_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_171_27_171_34_true:
+        %tmp.83 = lgetv %cad.2;
+        symbol [ cad %tmp.83 171 27 30 ];
+        %tmp.84 = as %tmp.83 { (!Null) };
+        %tmp.85 = 170;
+        %tmp.86 = gte %tmp.84 %tmp.85;
+        push %tmp.86;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_171_27_171_34_end:
+        %tmp.87 = phi [%tmp.82 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_12_171_34_begin] [%tmp.86 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_171_27_171_34_true] [%tmp.87 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_171_27_171_34_end];
+        bf %tmp.87 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_8_175_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_8_175_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_171_39_175_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 172 12 ]
+        symbol [ ADVICE_GOOD_FORM %tmp.89 172 27 43 ];
+        %tmp.89 = getv ? :ADVICE_GOOD_FORM;
+        symbol [ mAdviceState ? 172 12 24 ];
+        putv self :mAdviceState %tmp.89;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 173 12 ]
+        symbol [ COLOR_GOOD_GREEN %tmp.91 173 27 43 ];
+        %tmp.91 = getv ? :COLOR_GOOD_GREEN;
+        symbol [ mAdviceColor ? 173 12 24 ];
+        putv self :mAdviceColor %tmp.91;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 174 12 ]
+        ret ?;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_171_39_175_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_8_175_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_170_8_175_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 177 8 ]
+        symbol [ ADVICE_MAINTAIN %tmp.93 177 23 38 ];
+        %tmp.93 = getv ? :ADVICE_MAINTAIN;
+        symbol [ mAdviceState ? 177 8 20 ];
+        putv self :mAdviceState %tmp.93;
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 178 8 ]
+        symbol [ Gfx %tmp.94 178 23 26 ];
+        %tmp.94 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.95 178 27 38 ];
+        %tmp.95 = getv %tmp.94 :COLOR_WHITE;
+        symbol [ mAdviceColor ? 178 8 20 ];
+        putv self :mAdviceColor %tmp.95;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_147_36_179_4_stop:
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 190; @symbol_functiondef = [_updateEfficiency,190,20,37]; ]
+    protected
+    function _updateEfficiency() {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_190_40_215_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 191 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_190_40_215_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_190_40_215_4_stop" ]
+        %hrScore.1 = local;
+        symbol [ hrScore %hrScore.1 191 12 19 ];
+        %tmp.1 = 0.0;
+        lputv %hrScore.1 %tmp.1;
+        symbol [ hrScore %hrScore.1 191 12 19 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 192 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_190_40_215_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_190_40_215_4_stop" ]
+        %cadScore.2 = local;
+        symbol [ cadScore %cadScore.2 192 12 20 ];
+        %tmp.2 = 0.0;
+        lputv %cadScore.2 %tmp.2;
+        symbol [ cadScore %cadScore.2 192 12 20 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 193 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_190_40_215_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_190_40_215_4_stop" ]
+        %paceScore.3 = local;
+        symbol [ paceScore %paceScore.3 193 12 21 ];
+        %tmp.3 = 0.0;
+        lputv %paceScore.3 %tmp.3;
+        symbol [ paceScore %paceScore.3 193 12 21 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 195 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_195_8_197_8_if_stmt:
+        symbol [ mHeartRate %tmp.5 195 12 22 ];
+        %tmp.5 = getv ? :mHeartRate;
+        %tmp.6 = null;
+        %tmp.7 = ne %tmp.5 %tmp.6;
+        bf %tmp.7 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_195_8_197_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_195_8_197_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_195_32_197_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 196 12 ]
+        symbol [ mHeartRate %tmp.9 196 23 33 ];
+        %tmp.9 = getv ? :mHeartRate;
+        %tmp.10 = as %tmp.9 { (!Null) };
+        symbol [ toFloat %tmp.11 196 34 41 ];
+        %tmp.11 = getv function %tmp.10 :toFloat;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        symbol [ mZone2High %tmp.14 196 46 56 ];
+        %tmp.14 = getv ? :mZone2High;
+        symbol [ toFloat %tmp.15 196 57 64 ];
+        %tmp.15 = getv function %tmp.14 :toFloat;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        %tmp.17 = div %tmp.12 %tmp.16;
+        %tmp.18 = 0.5;
+        %tmp.19 = mul %tmp.17 %tmp.18;
+        lputv %hrScore.1 %tmp.19;
+        symbol [ hrScore %hrScore.1 196 12 19 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_195_32_197_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_195_8_197_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_195_8_197_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 199 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_199_8_201_8_if_stmt:
+        symbol [ mCadence %tmp.21 199 12 20 ];
+        %tmp.21 = getv ? :mCadence;
+        %tmp.22 = null;
+        %tmp.23 = ne %tmp.21 %tmp.22;
+        bf %tmp.23 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_199_8_201_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_199_8_201_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_199_30_201_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 200 12 ]
+        symbol [ mCadence %tmp.25 200 24 32 ];
+        %tmp.25 = getv ? :mCadence;
+        %tmp.26 = as %tmp.25 { (!Null) };
+        symbol [ toFloat %tmp.27 200 33 40 ];
+        %tmp.27 = getv function %tmp.26 :toFloat;
+        %tmp.28 = invoke %tmp.26 %tmp.27();
+        %tmp.29 = 180.0;
+        %tmp.30 = div %tmp.28 %tmp.29;
+        %tmp.31 = 0.3;
+        %tmp.32 = mul %tmp.30 %tmp.31;
+        lputv %cadScore.2 %tmp.32;
+        symbol [ cadScore %cadScore.2 200 12 20 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_199_30_201_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_199_8_201_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_199_8_201_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 203 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_8_208_8_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_12_203_45_begin:
+        symbol [ mPaceSecs %tmp.34 203 12 21 ];
+        %tmp.34 = getv ? :mPaceSecs;
+        %tmp.35 = null;
+        %tmp.36 = ne %tmp.34 %tmp.35;
+        bf %tmp.36 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_8_208_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_33_203_45_true:
+        symbol [ mPaceSecs %tmp.38 203 33 42 ];
+        %tmp.38 = getv ? :mPaceSecs;
+        %tmp.39 = as %tmp.38 { (!Null) };
+        %tmp.40 = 0;
+        %tmp.41 = gt %tmp.39 %tmp.40;
+        push %tmp.41;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_33_203_45_end:
+        %tmp.42 = phi [%tmp.36 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_12_203_45_begin] [%tmp.41 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_33_203_45_true] [%tmp.42 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_33_203_45_end];
+        bf %tmp.42 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_8_208_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_8_208_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_48_208_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 204 12 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_48_208_8_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_48_208_8_stop" ]
+        %ps.4 = local;
+        symbol [ ps %ps.4 204 16 18 ];
+        symbol [ mTargetPace %tmp.44 204 21 32 ];
+        %tmp.44 = getv ? :mTargetPace;
+        symbol [ toFloat %tmp.45 204 33 40 ];
+        %tmp.45 = getv function %tmp.44 :toFloat;
+        %tmp.46 = invoke %tmp.44 %tmp.45();
+        symbol [ mPaceSecs %tmp.48 204 45 54 ];
+        %tmp.48 = getv ? :mPaceSecs;
+        symbol [ toFloat %tmp.49 204 55 62 ];
+        %tmp.49 = getv function %tmp.48 :toFloat;
+        %tmp.50 = invoke %tmp.48 %tmp.49();
+        %tmp.51 = div %tmp.46 %tmp.50;
+        lputv %ps.4 %tmp.51;
+        symbol [ ps %ps.4 204 16 18 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 205 12 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_205_12_205_38_if_stmt:
+        %tmp.52 = lgetv %ps.4;
+        symbol [ ps %tmp.52 205 16 18 ];
+        %tmp.53 = 1.0;
+        %tmp.54 = gt %tmp.52 %tmp.53;
+        bf %tmp.54 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_205_12_205_38_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_205_12_205_38_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_205_26_205_38_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 205 28 ]
+        %tmp.55 = 1.0;
+        lputv %ps.4 %tmp.55;
+        symbol [ ps %ps.4 205 28 30 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_205_26_205_38_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_205_12_205_38_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_205_12_205_38_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 206 12 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_206_12_206_38_if_stmt:
+        %tmp.56 = lgetv %ps.4;
+        symbol [ ps %tmp.56 206 16 18 ];
+        %tmp.57 = 0.0;
+        %tmp.58 = lt %tmp.56 %tmp.57;
+        bf %tmp.58 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_206_12_206_38_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_206_12_206_38_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_206_26_206_38_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 206 28 ]
+        %tmp.59 = 0.0;
+        lputv %ps.4 %tmp.59;
+        symbol [ ps %ps.4 206 28 30 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_206_26_206_38_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_206_12_206_38_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_206_12_206_38_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 207 12 ]
+        %tmp.60 = lgetv %ps.4;
+        symbol [ ps %tmp.60 207 24 26 ];
+        %tmp.61 = 0.2;
+        %tmp.62 = mul %tmp.60 %tmp.61;
+        lputv %paceScore.3 %tmp.62;
+        symbol [ paceScore %paceScore.3 207 12 21 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_48_208_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_8_208_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_203_8_208_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 210 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_190_40_215_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_190_40_215_4_stop" ]
+        %raw.5 = local;
+        symbol [ raw %raw.5 210 12 15 ];
+        %tmp.63 = lgetv %hrScore.1;
+        symbol [ hrScore %tmp.63 210 19 26 ];
+        %tmp.64 = lgetv %cadScore.2;
+        symbol [ cadScore %tmp.64 210 29 37 ];
+        %tmp.65 = add %tmp.63 %tmp.64;
+        %tmp.66 = lgetv %paceScore.3;
+        symbol [ paceScore %tmp.66 210 40 49 ];
+        %tmp.67 = add %tmp.65 %tmp.66;
+        %tmp.68 = 100.0;
+        %tmp.69 = mul %tmp.67 %tmp.68;
+        lputv %raw.5 %tmp.69;
+        symbol [ raw %raw.5 210 12 15 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 211 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_211_8_211_40_if_stmt:
+        %tmp.70 = lgetv %raw.5;
+        symbol [ raw %tmp.70 211 12 15 ];
+        %tmp.71 = 100.0;
+        %tmp.72 = gt %tmp.70 %tmp.71;
+        bf %tmp.72 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_211_8_211_40_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_211_8_211_40_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_211_25_211_40_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 211 27 ]
+        %tmp.73 = 100.0;
+        lputv %raw.5 %tmp.73;
+        symbol [ raw %raw.5 211 27 30 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_211_25_211_40_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_211_8_211_40_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_211_8_211_40_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 212 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_212_8_212_40_if_stmt:
+        %tmp.74 = lgetv %raw.5;
+        symbol [ raw %tmp.74 212 12 15 ];
+        %tmp.75 = 0.0;
+        %tmp.76 = lt %tmp.74 %tmp.75;
+        bf %tmp.76 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_212_8_212_40_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_212_8_212_40_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_212_25_212_40_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 212 27 ]
+        %tmp.77 = 0.0;
+        lputv %raw.5 %tmp.77;
+        symbol [ raw %raw.5 212 27 30 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_212_25_212_40_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_212_8_212_40_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_212_8_212_40_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 214 8 ]
+        %tmp.78 = lgetv %raw.5;
+        symbol [ raw %tmp.78 214 22 25 ];
+        symbol [ toNumber %tmp.79 214 26 34 ];
+        %tmp.79 = getv function %tmp.78 :toNumber;
+        %tmp.80 = invoke %tmp.78 %tmp.79();
+        symbol [ mEfficiency ? 214 8 19 ];
+        putv self :mEfficiency %tmp.80;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_190_40_215_4_stop:
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 222; @symbol_functiondef = [onUpdate,222,13,21]; @symbol_param<0> = [dc,222,22,24]; ]
+    function onUpdate(dc) {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 223 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %w.1 = local;
+        symbol [ w %w.1 223 12 13 ];
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 223 17 19 ];
+        symbol [ getWidth %tmp.2 223 20 28 ];
+        %tmp.2 = getv function %tmp.1 :getWidth;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %w.1 %tmp.3;
+        symbol [ w %w.1 223 12 13 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 224 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %cx.2 = local;
+        symbol [ cx %cx.2 224 12 14 ];
+        %tmp.4 = lgetv %w.1;
+        symbol [ w %tmp.4 224 17 18 ];
+        %tmp.5 = 2;
+        %tmp.6 = div %tmp.4 %tmp.5;
+        lputv %cx.2 %tmp.6;
+        symbol [ cx %cx.2 224 12 14 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 227 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 227 8 10 ];
+        symbol [ setColor %tmp.8 227 11 19 ];
+        %tmp.8 = getv function %tmp.7 :setColor;
+        symbol [ Gfx %tmp.9 227 20 23 ];
+        %tmp.9 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.10 227 24 35 ];
+        %tmp.10 = getv %tmp.9 :COLOR_WHITE;
+        symbol [ Gfx %tmp.11 227 37 40 ];
+        %tmp.11 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.12 227 41 52 ];
+        %tmp.12 = getv %tmp.11 :COLOR_BLACK;
+        invoke %tmp.7 %tmp.8(%tmp.10, %tmp.12);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 228 8 ]
+        %tmp.13 = lgetv %dc;
+        symbol [ dc %tmp.13 228 8 10 ];
+        symbol [ clear %tmp.14 228 11 16 ];
+        %tmp.14 = getv function %tmp.13 :clear;
+        invoke %tmp.13 %tmp.14();
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 233 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %hrColor.3 = local;
+        symbol [ hrColor %hrColor.3 233 12 19 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 234 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_8_240_8_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_12_234_47_begin:
+        symbol [ mHeartRate %tmp.16 234 12 22 ];
+        %tmp.16 = getv ? :mHeartRate;
+        %tmp.17 = null;
+        %tmp.18 = ne %tmp.16 %tmp.17;
+        bf %tmp.18 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_8_240_8_if_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_34_234_47_true:
+        symbol [ mHeartRate %tmp.20 234 34 44 ];
+        %tmp.20 = getv ? :mHeartRate;
+        %tmp.21 = as %tmp.20 { (!Null) };
+        symbol [ mZone2High %tmp.23 234 47 57 ];
+        %tmp.23 = getv ? :mZone2High;
+        %tmp.24 = gt %tmp.21 %tmp.23;
+        push %tmp.24;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_34_234_47_end:
+        %tmp.25 = phi [%tmp.18 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_12_234_47_begin] [%tmp.24 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_34_234_47_true] [%tmp.25 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_34_234_47_end];
+        bf %tmp.25 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_8_240_8_if_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_8_240_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_59_236_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 235 12 ]
+        symbol [ COLOR_ALERT_RED %tmp.27 235 22 37 ];
+        %tmp.27 = getv ? :COLOR_ALERT_RED;
+        lputv %hrColor.3 %tmp.27;
+        symbol [ hrColor %hrColor.3 235 12 19 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_59_236_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_8_240_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_8_240_8_if_false:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 236 15 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_15_240_8_if_stmt:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_19_236_54_begin:
+        symbol [ mHeartRate %tmp.29 236 19 29 ];
+        %tmp.29 = getv ? :mHeartRate;
+        %tmp.30 = null;
+        %tmp.31 = ne %tmp.29 %tmp.30;
+        bf %tmp.31 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_15_240_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_41_236_54_true:
+        symbol [ mHeartRate %tmp.33 236 41 51 ];
+        %tmp.33 = getv ? :mHeartRate;
+        %tmp.34 = as %tmp.33 { (!Null) };
+        symbol [ mZone2Low %tmp.36 236 54 63 ];
+        %tmp.36 = getv ? :mZone2Low;
+        %tmp.37 = lt %tmp.34 %tmp.36;
+        push %tmp.37;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_41_236_54_end:
+        %tmp.38 = phi [%tmp.31 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_19_236_54_begin] [%tmp.37 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_41_236_54_true] [%tmp.38 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_41_236_54_end];
+        bf %tmp.38 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_15_240_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_15_240_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_65_238_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 237 12 ]
+        symbol [ COLOR_WARN_YELLOW %tmp.40 237 22 39 ];
+        %tmp.40 = getv ? :COLOR_WARN_YELLOW;
+        lputv %hrColor.3 %tmp.40;
+        symbol [ hrColor %hrColor.3 237 12 19 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_65_238_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_15_240_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_15_240_8_if_else_false:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_238_15_240_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 239 12 ]
+        symbol [ Gfx %tmp.41 239 22 25 ];
+        %tmp.41 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.42 239 26 37 ];
+        %tmp.42 = getv %tmp.41 :COLOR_WHITE;
+        lputv %hrColor.3 %tmp.42;
+        symbol [ hrColor %hrColor.3 239 12 19 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_238_15_240_8_stop:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_236_15_240_8_if_end:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_234_8_240_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 243 8 ]
+        %tmp.43 = lgetv %dc;
+        symbol [ dc %tmp.43 243 8 10 ];
+        symbol [ setColor %tmp.44 243 11 19 ];
+        %tmp.44 = getv function %tmp.43 :setColor;
+        symbol [ Gfx %tmp.45 243 20 23 ];
+        %tmp.45 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.46 243 24 37 ];
+        %tmp.46 = getv %tmp.45 :COLOR_LT_GRAY;
+        symbol [ Gfx %tmp.47 243 39 42 ];
+        %tmp.47 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.48 243 43 60 ];
+        %tmp.48 = getv %tmp.47 :COLOR_TRANSPARENT;
+        invoke %tmp.43 %tmp.44(%tmp.46, %tmp.48);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 244 8 ]
+        %tmp.49 = lgetv %dc;
+        symbol [ dc %tmp.49 244 8 10 ];
+        symbol [ drawText %tmp.50 244 11 19 ];
+        %tmp.50 = getv function %tmp.49 :drawText;
+        %tmp.51 = lgetv %cx.2;
+        symbol [ cx %tmp.51 244 20 22 ];
+        symbol [ HR_LABEL_Y %tmp.53 244 24 34 ];
+        %tmp.53 = getv ? :HR_LABEL_Y;
+        symbol [ Gfx %tmp.54 244 36 39 ];
+        %tmp.54 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.55 244 40 49 ];
+        %tmp.55 = getv %tmp.54 :FONT_TINY;
+        symbol [ Ui %tmp.56 245 20 22 ];
+        %tmp.56 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.57 245 23 35 ];
+        %tmp.57 = getv function %tmp.56 :loadResource;
+        symbol [ Rez %tmp.59 245 36 39 ];
+        %tmp.59 = getv ? :Rez;
+        symbol [ Strings %tmp.60 245 40 47 ];
+        %tmp.60 = getv %tmp.59 :Strings;
+        symbol [ label_hr %tmp.61 245 48 56 ];
+        %tmp.61 = getv %tmp.60 :label_hr;
+        %tmp.62 = invoke %tmp.56 %tmp.57(%tmp.61);
+        symbol [ Gfx %tmp.63 246 20 23 ];
+        %tmp.63 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.64 246 24 43 ];
+        %tmp.64 = getv %tmp.63 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.49 %tmp.50(%tmp.51, %tmp.53, %tmp.55, %tmp.62, %tmp.64);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 249 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %hrValStr.4 = local;
+        symbol [ hrValStr %hrValStr.4 249 12 20 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 250 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_250_8_255_8_if_stmt:
+        symbol [ mHeartRate %tmp.66 250 12 22 ];
+        %tmp.66 = getv ? :mHeartRate;
+        %tmp.67 = null;
+        %tmp.68 = ne %tmp.66 %tmp.67;
+        bf %tmp.68 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_250_8_255_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_250_8_255_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_250_32_252_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 251 12 ]
+        symbol [ mHeartRate %tmp.70 251 23 33 ];
+        %tmp.70 = getv ? :mHeartRate;
+        %tmp.71 = as %tmp.70 { (!Null) };
+        symbol [ toString %tmp.72 251 34 42 ];
+        %tmp.72 = getv function %tmp.71 :toString;
+        %tmp.73 = invoke %tmp.71 %tmp.72();
+        %tmp.74 = "/";
+        %tmp.75 = add %tmp.73 %tmp.74;
+        symbol [ mZone2High %tmp.77 251 53 63 ];
+        %tmp.77 = getv ? :mZone2High;
+        symbol [ toString %tmp.78 251 64 72 ];
+        %tmp.78 = getv function %tmp.77 :toString;
+        %tmp.79 = invoke %tmp.77 %tmp.78();
+        %tmp.80 = add %tmp.75 %tmp.79;
+        lputv %hrValStr.4 %tmp.80;
+        symbol [ hrValStr %hrValStr.4 251 12 20 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_250_32_252_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_250_8_255_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_250_8_255_8_if_else_false:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_252_15_255_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 253 12 ]
+        symbol [ Ui %tmp.81 253 23 25 ];
+        %tmp.81 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.82 253 26 38 ];
+        %tmp.82 = getv function %tmp.81 :loadResource;
+        symbol [ Rez %tmp.84 253 39 42 ];
+        %tmp.84 = getv ? :Rez;
+        symbol [ Strings %tmp.85 253 43 50 ];
+        %tmp.85 = getv %tmp.84 :Strings;
+        symbol [ no_data %tmp.86 253 51 58 ];
+        %tmp.86 = getv %tmp.85 :no_data;
+        %tmp.87 = invoke %tmp.81 %tmp.82(%tmp.86);
+        %tmp.88 = "/";
+        %tmp.89 = add %tmp.87 %tmp.88;
+        symbol [ mZone2High %tmp.91 254 29 39 ];
+        %tmp.91 = getv ? :mZone2High;
+        symbol [ toString %tmp.92 254 40 48 ];
+        %tmp.92 = getv function %tmp.91 :toString;
+        %tmp.93 = invoke %tmp.91 %tmp.92();
+        %tmp.94 = add %tmp.89 %tmp.93;
+        lputv %hrValStr.4 %tmp.94;
+        symbol [ hrValStr %hrValStr.4 253 12 20 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_252_15_255_8_stop:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_250_8_255_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 256 8 ]
+        %tmp.95 = lgetv %dc;
+        symbol [ dc %tmp.95 256 8 10 ];
+        symbol [ setColor %tmp.96 256 11 19 ];
+        %tmp.96 = getv function %tmp.95 :setColor;
+        %tmp.97 = lgetv %hrColor.3;
+        symbol [ hrColor %tmp.97 256 20 27 ];
+        symbol [ Gfx %tmp.98 256 29 32 ];
+        %tmp.98 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.99 256 33 50 ];
+        %tmp.99 = getv %tmp.98 :COLOR_TRANSPARENT;
+        invoke %tmp.95 %tmp.96(%tmp.97, %tmp.99);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 257 8 ]
+        %tmp.100 = lgetv %dc;
+        symbol [ dc %tmp.100 257 8 10 ];
+        symbol [ drawText %tmp.101 257 11 19 ];
+        %tmp.101 = getv function %tmp.100 :drawText;
+        %tmp.102 = lgetv %cx.2;
+        symbol [ cx %tmp.102 257 20 22 ];
+        symbol [ HR_VALUE_Y %tmp.104 257 24 34 ];
+        %tmp.104 = getv ? :HR_VALUE_Y;
+        symbol [ Gfx %tmp.105 257 36 39 ];
+        %tmp.105 = getm $.Toybox.Graphics;
+        symbol [ FONT_NUMBER_HOT %tmp.106 257 40 55 ];
+        %tmp.106 = getv %tmp.105 :FONT_NUMBER_HOT;
+        %tmp.107 = lgetv %hrValStr.4;
+        symbol [ hrValStr %tmp.107 258 20 28 ];
+        symbol [ Gfx %tmp.108 258 30 33 ];
+        %tmp.108 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.109 258 34 53 ];
+        %tmp.109 = getv %tmp.108 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.100 %tmp.101(%tmp.102, %tmp.104, %tmp.106, %tmp.107, %tmp.109);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 260 8 ]
+        %tmp.110 = self;
+        symbol [ _drawDivider %tmp.111 260 8 20 ];
+        %tmp.111 = getv function %tmp.110 :_drawDivider;
+        %tmp.112 = lgetv %dc;
+        symbol [ dc %tmp.112 260 21 23 ];
+        symbol [ DIVIDER_1_Y %tmp.114 260 25 36 ];
+        %tmp.114 = getv ? :DIVIDER_1_Y;
+        %tmp.115 = lgetv %w.1;
+        symbol [ w %tmp.115 260 38 39 ];
+        invoke %tmp.110 %tmp.111(%tmp.112, %tmp.114, %tmp.115);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 265 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %leftCX.5 = local;
+        symbol [ leftCX %leftCX.5 265 12 18 ];
+        %tmp.116 = lgetv %cx.2;
+        symbol [ cx %tmp.116 265 22 24 ];
+        %tmp.117 = 2;
+        %tmp.118 = div %tmp.116 %tmp.117;
+        lputv %leftCX.5 %tmp.118;
+        symbol [ leftCX %leftCX.5 265 12 18 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 266 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %rightCX.6 = local;
+        symbol [ rightCX %rightCX.6 266 12 19 ];
+        %tmp.119 = lgetv %cx.2;
+        symbol [ cx %tmp.119 266 22 24 ];
+        %tmp.120 = lgetv %cx.2;
+        symbol [ cx %tmp.120 266 27 29 ];
+        %tmp.121 = 2;
+        %tmp.122 = div %tmp.120 %tmp.121;
+        %tmp.123 = add %tmp.119 %tmp.122;
+        lputv %rightCX.6 %tmp.123;
+        symbol [ rightCX %rightCX.6 266 12 19 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 269 8 ]
+        %tmp.124 = lgetv %dc;
+        symbol [ dc %tmp.124 269 8 10 ];
+        symbol [ setColor %tmp.125 269 11 19 ];
+        %tmp.125 = getv function %tmp.124 :setColor;
+        symbol [ COLOR_DIVIDER_GRAY %tmp.127 269 20 38 ];
+        %tmp.127 = getv ? :COLOR_DIVIDER_GRAY;
+        symbol [ Gfx %tmp.128 269 40 43 ];
+        %tmp.128 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.129 269 44 61 ];
+        %tmp.129 = getv %tmp.128 :COLOR_TRANSPARENT;
+        invoke %tmp.124 %tmp.125(%tmp.127, %tmp.129);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 270 8 ]
+        %tmp.130 = lgetv %dc;
+        symbol [ dc %tmp.130 270 8 10 ];
+        symbol [ drawLine %tmp.131 270 11 19 ];
+        %tmp.131 = getv function %tmp.130 :drawLine;
+        %tmp.132 = lgetv %cx.2;
+        symbol [ cx %tmp.132 270 20 22 ];
+        symbol [ DIVIDER_1_Y %tmp.134 270 24 35 ];
+        %tmp.134 = getv ? :DIVIDER_1_Y;
+        %tmp.135 = 4;
+        %tmp.136 = add %tmp.134 %tmp.135;
+        %tmp.137 = lgetv %cx.2;
+        symbol [ cx %tmp.137 270 41 43 ];
+        symbol [ DIVIDER_2_Y %tmp.139 270 45 56 ];
+        %tmp.139 = getv ? :DIVIDER_2_Y;
+        %tmp.140 = 4;
+        %tmp.141 = sub %tmp.139 %tmp.140;
+        invoke %tmp.130 %tmp.131(%tmp.132, %tmp.136, %tmp.137, %tmp.141);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 273 8 ]
+        %tmp.142 = lgetv %dc;
+        symbol [ dc %tmp.142 273 8 10 ];
+        symbol [ setColor %tmp.143 273 11 19 ];
+        %tmp.143 = getv function %tmp.142 :setColor;
+        symbol [ Gfx %tmp.144 273 20 23 ];
+        %tmp.144 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.145 273 24 37 ];
+        %tmp.145 = getv %tmp.144 :COLOR_LT_GRAY;
+        symbol [ Gfx %tmp.146 273 39 42 ];
+        %tmp.146 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.147 273 43 60 ];
+        %tmp.147 = getv %tmp.146 :COLOR_TRANSPARENT;
+        invoke %tmp.142 %tmp.143(%tmp.145, %tmp.147);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 274 8 ]
+        %tmp.148 = lgetv %dc;
+        symbol [ dc %tmp.148 274 8 10 ];
+        symbol [ drawText %tmp.149 274 11 19 ];
+        %tmp.149 = getv function %tmp.148 :drawText;
+        %tmp.150 = lgetv %leftCX.5;
+        symbol [ leftCX %tmp.150 274 20 26 ];
+        symbol [ PACE_LABEL_Y %tmp.152 274 28 40 ];
+        %tmp.152 = getv ? :PACE_LABEL_Y;
+        symbol [ Gfx %tmp.153 274 42 45 ];
+        %tmp.153 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.154 274 46 55 ];
+        %tmp.154 = getv %tmp.153 :FONT_TINY;
+        symbol [ Ui %tmp.155 275 20 22 ];
+        %tmp.155 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.156 275 23 35 ];
+        %tmp.156 = getv function %tmp.155 :loadResource;
+        symbol [ Rez %tmp.158 275 36 39 ];
+        %tmp.158 = getv ? :Rez;
+        symbol [ Strings %tmp.159 275 40 47 ];
+        %tmp.159 = getv %tmp.158 :Strings;
+        symbol [ label_pace %tmp.160 275 48 58 ];
+        %tmp.160 = getv %tmp.159 :label_pace;
+        %tmp.161 = invoke %tmp.155 %tmp.156(%tmp.160);
+        symbol [ Gfx %tmp.162 276 20 23 ];
+        %tmp.162 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.163 276 24 43 ];
+        %tmp.163 = getv %tmp.162 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.148 %tmp.149(%tmp.150, %tmp.152, %tmp.154, %tmp.161, %tmp.163);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 279 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %paceStr.7 = local;
+        symbol [ paceStr %paceStr.7 279 12 19 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 280 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_8_286_8_if_stmt:
+        symbol [ mPaceSecs %tmp.165 280 12 21 ];
+        %tmp.165 = getv ? :mPaceSecs;
+        %tmp.166 = null;
+        %tmp.167 = ne %tmp.165 %tmp.166;
+        bf %tmp.167 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_8_286_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_8_286_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_31_284_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 281 12 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_31_284_8_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_31_284_8_stop" ]
+        %mins.8 = local;
+        symbol [ mins %mins.8 281 16 20 ];
+        symbol [ mPaceSecs %tmp.169 281 23 32 ];
+        %tmp.169 = getv ? :mPaceSecs;
+        %tmp.170 = as %tmp.169 { (!Null) };
+        %tmp.171 = 60;
+        %tmp.172 = div %tmp.170 %tmp.171;
+        lputv %mins.8 %tmp.172;
+        symbol [ mins %mins.8 281 16 20 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 282 12 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_31_284_8_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_31_284_8_stop" ]
+        %secs.9 = local;
+        symbol [ secs %secs.9 282 16 20 ];
+        symbol [ mPaceSecs %tmp.174 282 23 32 ];
+        %tmp.174 = getv ? :mPaceSecs;
+        %tmp.175 = as %tmp.174 { (!Null) };
+        %tmp.176 = 60;
+        %tmp.177 = mod %tmp.175 %tmp.176;
+        lputv %secs.9 %tmp.177;
+        symbol [ secs %secs.9 282 16 20 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 283 12 ]
+        %tmp.178 = lgetv %mins.8;
+        symbol [ mins %tmp.178 283 23 27 ];
+        symbol [ toString %tmp.179 283 28 36 ];
+        %tmp.179 = getv function %tmp.178 :toString;
+        %tmp.180 = invoke %tmp.178 %tmp.179();
+        %tmp.181 = ":";
+        %tmp.182 = add %tmp.180 %tmp.181;
+        %tmp.183 = lgetv %secs.9;
+        symbol [ secs %tmp.183 283 47 51 ];
+        symbol [ format %tmp.184 283 52 58 ];
+        %tmp.184 = getv function %tmp.183 :format;
+        %tmp.185 = "%02d";
+        %tmp.186 = invoke %tmp.183 %tmp.184(%tmp.185);
+        %tmp.187 = add %tmp.182 %tmp.186;
+        lputv %paceStr.7 %tmp.187;
+        symbol [ paceStr %paceStr.7 283 12 19 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_31_284_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_8_286_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_8_286_8_if_else_false:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_284_15_286_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 285 12 ]
+        symbol [ Ui %tmp.188 285 22 24 ];
+        %tmp.188 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.189 285 25 37 ];
+        %tmp.189 = getv function %tmp.188 :loadResource;
+        symbol [ Rez %tmp.191 285 38 41 ];
+        %tmp.191 = getv ? :Rez;
+        symbol [ Strings %tmp.192 285 42 49 ];
+        %tmp.192 = getv %tmp.191 :Strings;
+        symbol [ no_pace %tmp.193 285 50 57 ];
+        %tmp.193 = getv %tmp.192 :no_pace;
+        %tmp.194 = invoke %tmp.188 %tmp.189(%tmp.193);
+        lputv %paceStr.7 %tmp.194;
+        symbol [ paceStr %paceStr.7 285 12 19 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_284_15_286_8_stop:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_280_8_286_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 287 8 ]
+        %tmp.195 = lgetv %dc;
+        symbol [ dc %tmp.195 287 8 10 ];
+        symbol [ setColor %tmp.196 287 11 19 ];
+        %tmp.196 = getv function %tmp.195 :setColor;
+        symbol [ Gfx %tmp.197 287 20 23 ];
+        %tmp.197 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.198 287 24 35 ];
+        %tmp.198 = getv %tmp.197 :COLOR_WHITE;
+        symbol [ Gfx %tmp.199 287 37 40 ];
+        %tmp.199 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.200 287 41 58 ];
+        %tmp.200 = getv %tmp.199 :COLOR_TRANSPARENT;
+        invoke %tmp.195 %tmp.196(%tmp.198, %tmp.200);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 288 8 ]
+        %tmp.201 = lgetv %dc;
+        symbol [ dc %tmp.201 288 8 10 ];
+        symbol [ drawText %tmp.202 288 11 19 ];
+        %tmp.202 = getv function %tmp.201 :drawText;
+        %tmp.203 = lgetv %leftCX.5;
+        symbol [ leftCX %tmp.203 288 20 26 ];
+        symbol [ PACE_VALUE_Y %tmp.205 288 28 40 ];
+        %tmp.205 = getv ? :PACE_VALUE_Y;
+        symbol [ Gfx %tmp.206 288 42 45 ];
+        %tmp.206 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.207 288 46 57 ];
+        %tmp.207 = getv %tmp.206 :FONT_MEDIUM;
+        %tmp.208 = lgetv %paceStr.7;
+        symbol [ paceStr %tmp.208 289 20 27 ];
+        symbol [ Gfx %tmp.209 289 29 32 ];
+        %tmp.209 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.210 289 33 52 ];
+        %tmp.210 = getv %tmp.209 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.201 %tmp.202(%tmp.203, %tmp.205, %tmp.207, %tmp.208, %tmp.210);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 292 8 ]
+        %tmp.211 = lgetv %dc;
+        symbol [ dc %tmp.211 292 8 10 ];
+        symbol [ setColor %tmp.212 292 11 19 ];
+        %tmp.212 = getv function %tmp.211 :setColor;
+        symbol [ Gfx %tmp.213 292 20 23 ];
+        %tmp.213 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.214 292 24 37 ];
+        %tmp.214 = getv %tmp.213 :COLOR_LT_GRAY;
+        symbol [ Gfx %tmp.215 292 39 42 ];
+        %tmp.215 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.216 292 43 60 ];
+        %tmp.216 = getv %tmp.215 :COLOR_TRANSPARENT;
+        invoke %tmp.211 %tmp.212(%tmp.214, %tmp.216);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 293 8 ]
+        %tmp.217 = lgetv %dc;
+        symbol [ dc %tmp.217 293 8 10 ];
+        symbol [ drawText %tmp.218 293 11 19 ];
+        %tmp.218 = getv function %tmp.217 :drawText;
+        %tmp.219 = lgetv %rightCX.6;
+        symbol [ rightCX %tmp.219 293 20 27 ];
+        symbol [ PACE_LABEL_Y %tmp.221 293 29 41 ];
+        %tmp.221 = getv ? :PACE_LABEL_Y;
+        symbol [ Gfx %tmp.222 293 43 46 ];
+        %tmp.222 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.223 293 47 56 ];
+        %tmp.223 = getv %tmp.222 :FONT_TINY;
+        symbol [ Ui %tmp.224 294 20 22 ];
+        %tmp.224 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.225 294 23 35 ];
+        %tmp.225 = getv function %tmp.224 :loadResource;
+        symbol [ Rez %tmp.227 294 36 39 ];
+        %tmp.227 = getv ? :Rez;
+        symbol [ Strings %tmp.228 294 40 47 ];
+        %tmp.228 = getv %tmp.227 :Strings;
+        symbol [ label_cadence %tmp.229 294 48 61 ];
+        %tmp.229 = getv %tmp.228 :label_cadence;
+        %tmp.230 = invoke %tmp.224 %tmp.225(%tmp.229);
+        symbol [ Gfx %tmp.231 295 20 23 ];
+        %tmp.231 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.232 295 24 43 ];
+        %tmp.232 = getv %tmp.231 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.217 %tmp.218(%tmp.219, %tmp.221, %tmp.223, %tmp.230, %tmp.232);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 298 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %cadStr.10 = local;
+        symbol [ cadStr %cadStr.10 298 12 18 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 299 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %cadColor.11 = local;
+        symbol [ cadColor %cadColor.11 299 12 20 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 300 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_300_8_308_8_if_stmt:
+        symbol [ mCadence %tmp.234 300 12 20 ];
+        %tmp.234 = getv ? :mCadence;
+        %tmp.235 = null;
+        %tmp.236 = ne %tmp.234 %tmp.235;
+        bf %tmp.236 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_300_8_308_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_300_8_308_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_300_30_305_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 301 12 ]
+        symbol [ mCadence %tmp.238 301 23 31 ];
+        %tmp.238 = getv ? :mCadence;
+        %tmp.239 = as %tmp.238 { (!Null) };
+        symbol [ toString %tmp.240 301 32 40 ];
+        %tmp.240 = getv function %tmp.239 :toString;
+        %tmp.241 = invoke %tmp.239 %tmp.240();
+        lputv %cadStr.10 %tmp.241;
+        symbol [ cadStr %cadStr.10 301 12 18 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 302 12 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_302_23_304_29_begin:
+        symbol [ mAdviceState %tmp.243 302 24 36 ];
+        %tmp.243 = getv ? :mAdviceState;
+        symbol [ ADVICE_CADENCE_LOW %tmp.245 302 40 58 ];
+        %tmp.245 = getv ? :ADVICE_CADENCE_LOW;
+        %tmp.246 = eq %tmp.243 %tmp.245;
+        bf %tmp.246 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_302_23_304_29_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_302_23_304_29_true:
+        symbol [ COLOR_WARN_YELLOW %tmp.248 303 25 42 ];
+        %tmp.248 = getv ? :COLOR_WARN_YELLOW;
+        push %tmp.248;
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_302_23_304_29_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_302_23_304_29_else_false:
+        symbol [ Gfx %tmp.249 304 25 28 ];
+        %tmp.249 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.250 304 29 40 ];
+        %tmp.250 = getv %tmp.249 :COLOR_WHITE;
+        push %tmp.250;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_302_23_304_29_end:
+        %tmp.251 = phi [%tmp.246 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_302_23_304_29_begin] [%tmp.248 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_302_23_304_29_true] [%tmp.250 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_302_23_304_29_else_false] [%tmp.251 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_302_23_304_29_end];
+        lputv %cadColor.11 %tmp.251;
+        symbol [ cadColor %cadColor.11 302 12 20 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_300_30_305_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_300_8_308_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_300_8_308_8_if_else_false:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_305_15_308_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 306 12 ]
+        symbol [ Ui %tmp.252 306 23 25 ];
+        %tmp.252 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.253 306 26 38 ];
+        %tmp.253 = getv function %tmp.252 :loadResource;
+        symbol [ Rez %tmp.255 306 39 42 ];
+        %tmp.255 = getv ? :Rez;
+        symbol [ Strings %tmp.256 306 43 50 ];
+        %tmp.256 = getv %tmp.255 :Strings;
+        symbol [ no_data %tmp.257 306 51 58 ];
+        %tmp.257 = getv %tmp.256 :no_data;
+        %tmp.258 = invoke %tmp.252 %tmp.253(%tmp.257);
+        lputv %cadStr.10 %tmp.258;
+        symbol [ cadStr %cadStr.10 306 12 18 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 307 12 ]
+        symbol [ Gfx %tmp.259 307 23 26 ];
+        %tmp.259 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.260 307 27 38 ];
+        %tmp.260 = getv %tmp.259 :COLOR_WHITE;
+        lputv %cadColor.11 %tmp.260;
+        symbol [ cadColor %cadColor.11 307 12 20 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_305_15_308_8_stop:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_300_8_308_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 309 8 ]
+        %tmp.261 = lgetv %dc;
+        symbol [ dc %tmp.261 309 8 10 ];
+        symbol [ setColor %tmp.262 309 11 19 ];
+        %tmp.262 = getv function %tmp.261 :setColor;
+        %tmp.263 = lgetv %cadColor.11;
+        symbol [ cadColor %tmp.263 309 20 28 ];
+        symbol [ Gfx %tmp.264 309 30 33 ];
+        %tmp.264 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.265 309 34 51 ];
+        %tmp.265 = getv %tmp.264 :COLOR_TRANSPARENT;
+        invoke %tmp.261 %tmp.262(%tmp.263, %tmp.265);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 310 8 ]
+        %tmp.266 = lgetv %dc;
+        symbol [ dc %tmp.266 310 8 10 ];
+        symbol [ drawText %tmp.267 310 11 19 ];
+        %tmp.267 = getv function %tmp.266 :drawText;
+        %tmp.268 = lgetv %rightCX.6;
+        symbol [ rightCX %tmp.268 310 20 27 ];
+        symbol [ PACE_VALUE_Y %tmp.270 310 29 41 ];
+        %tmp.270 = getv ? :PACE_VALUE_Y;
+        symbol [ Gfx %tmp.271 310 43 46 ];
+        %tmp.271 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.272 310 47 58 ];
+        %tmp.272 = getv %tmp.271 :FONT_MEDIUM;
+        %tmp.273 = lgetv %cadStr.10;
+        symbol [ cadStr %tmp.273 311 20 26 ];
+        symbol [ Gfx %tmp.274 311 28 31 ];
+        %tmp.274 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.275 311 32 51 ];
+        %tmp.275 = getv %tmp.274 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.266 %tmp.267(%tmp.268, %tmp.270, %tmp.272, %tmp.273, %tmp.275);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 313 8 ]
+        %tmp.276 = self;
+        symbol [ _drawDivider %tmp.277 313 8 20 ];
+        %tmp.277 = getv function %tmp.276 :_drawDivider;
+        %tmp.278 = lgetv %dc;
+        symbol [ dc %tmp.278 313 21 23 ];
+        symbol [ DIVIDER_2_Y %tmp.280 313 25 36 ];
+        %tmp.280 = getv ? :DIVIDER_2_Y;
+        %tmp.281 = lgetv %w.1;
+        symbol [ w %tmp.281 313 38 39 ];
+        invoke %tmp.276 %tmp.277(%tmp.278, %tmp.280, %tmp.281);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 318 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %effLabel.12 = local;
+        symbol [ effLabel %effLabel.12 318 12 20 ];
+        symbol [ Ui %tmp.282 318 23 25 ];
+        %tmp.282 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.283 318 26 38 ];
+        %tmp.283 = getv function %tmp.282 :loadResource;
+        symbol [ Rez %tmp.285 318 39 42 ];
+        %tmp.285 = getv ? :Rez;
+        symbol [ Strings %tmp.286 318 43 50 ];
+        %tmp.286 = getv %tmp.285 :Strings;
+        symbol [ label_efficiency %tmp.287 318 51 67 ];
+        %tmp.287 = getv %tmp.286 :label_efficiency;
+        %tmp.288 = invoke %tmp.282 %tmp.283(%tmp.287);
+        %tmp.289 = ": ";
+        %tmp.290 = add %tmp.288 %tmp.289;
+        symbol [ mEfficiency %tmp.292 319 30 41 ];
+        %tmp.292 = getv ? :mEfficiency;
+        symbol [ toString %tmp.293 319 42 50 ];
+        %tmp.293 = getv function %tmp.292 :toString;
+        %tmp.294 = invoke %tmp.292 %tmp.293();
+        %tmp.295 = add %tmp.290 %tmp.294;
+        %tmp.296 = "%";
+        %tmp.297 = add %tmp.295 %tmp.296;
+        lputv %effLabel.12 %tmp.297;
+        symbol [ effLabel %effLabel.12 318 12 20 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 320 8 ]
+        %tmp.298 = lgetv %dc;
+        symbol [ dc %tmp.298 320 8 10 ];
+        symbol [ setColor %tmp.299 320 11 19 ];
+        %tmp.299 = getv function %tmp.298 :setColor;
+        symbol [ Gfx %tmp.300 320 20 23 ];
+        %tmp.300 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.301 320 24 35 ];
+        %tmp.301 = getv %tmp.300 :COLOR_WHITE;
+        symbol [ Gfx %tmp.302 320 37 40 ];
+        %tmp.302 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.303 320 41 58 ];
+        %tmp.303 = getv %tmp.302 :COLOR_TRANSPARENT;
+        invoke %tmp.298 %tmp.299(%tmp.301, %tmp.303);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 321 8 ]
+        %tmp.304 = lgetv %dc;
+        symbol [ dc %tmp.304 321 8 10 ];
+        symbol [ drawText %tmp.305 321 11 19 ];
+        %tmp.305 = getv function %tmp.304 :drawText;
+        %tmp.306 = lgetv %cx.2;
+        symbol [ cx %tmp.306 321 20 22 ];
+        symbol [ EFF_LABEL_Y %tmp.308 321 24 35 ];
+        %tmp.308 = getv ? :EFF_LABEL_Y;
+        symbol [ Gfx %tmp.309 321 37 40 ];
+        %tmp.309 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.310 321 41 50 ];
+        %tmp.310 = getv %tmp.309 :FONT_TINY;
+        %tmp.311 = lgetv %effLabel.12;
+        symbol [ effLabel %tmp.311 322 20 28 ];
+        symbol [ Gfx %tmp.312 322 30 33 ];
+        %tmp.312 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.313 322 34 53 ];
+        %tmp.313 = getv %tmp.312 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.304 %tmp.305(%tmp.306, %tmp.308, %tmp.310, %tmp.311, %tmp.313);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 324 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %barX.13 = local;
+        symbol [ barX %barX.13 324 12 16 ];
+        %tmp.314 = lgetv %w.1;
+        symbol [ w %tmp.314 324 23 24 ];
+        symbol [ EFF_BAR_MAX_W %tmp.316 324 27 40 ];
+        %tmp.316 = getv ? :EFF_BAR_MAX_W;
+        %tmp.317 = sub %tmp.314 %tmp.316;
+        %tmp.318 = 2;
+        %tmp.319 = div %tmp.317 %tmp.318;
+        lputv %barX.13 %tmp.319;
+        symbol [ barX %barX.13 324 12 16 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 325 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %barFill.14 = local;
+        symbol [ barFill %barFill.14 325 12 19 ];
+        symbol [ mEfficiency %tmp.321 325 22 33 ];
+        %tmp.321 = getv ? :mEfficiency;
+        symbol [ EFF_BAR_MAX_W %tmp.323 325 36 49 ];
+        %tmp.323 = getv ? :EFF_BAR_MAX_W;
+        %tmp.324 = mul %tmp.321 %tmp.323;
+        %tmp.325 = 100;
+        %tmp.326 = div %tmp.324 %tmp.325;
+        lputv %barFill.14 %tmp.326;
+        symbol [ barFill %barFill.14 325 12 19 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 328 8 ]
+        %tmp.327 = lgetv %dc;
+        symbol [ dc %tmp.327 328 8 10 ];
+        symbol [ setColor %tmp.328 328 11 19 ];
+        %tmp.328 = getv function %tmp.327 :setColor;
+        symbol [ COLOR_DIVIDER_GRAY %tmp.330 328 20 38 ];
+        %tmp.330 = getv ? :COLOR_DIVIDER_GRAY;
+        symbol [ Gfx %tmp.331 328 40 43 ];
+        %tmp.331 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.332 328 44 61 ];
+        %tmp.332 = getv %tmp.331 :COLOR_TRANSPARENT;
+        invoke %tmp.327 %tmp.328(%tmp.330, %tmp.332);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 329 8 ]
+        %tmp.333 = lgetv %dc;
+        symbol [ dc %tmp.333 329 8 10 ];
+        symbol [ fillRectangle %tmp.334 329 11 24 ];
+        %tmp.334 = getv function %tmp.333 :fillRectangle;
+        %tmp.335 = lgetv %barX.13;
+        symbol [ barX %tmp.335 329 25 29 ];
+        symbol [ EFF_BAR_Y %tmp.337 329 31 40 ];
+        %tmp.337 = getv ? :EFF_BAR_Y;
+        symbol [ EFF_BAR_MAX_W %tmp.339 329 42 55 ];
+        %tmp.339 = getv ? :EFF_BAR_MAX_W;
+        symbol [ EFF_BAR_H %tmp.341 329 57 66 ];
+        %tmp.341 = getv ? :EFF_BAR_H;
+        invoke %tmp.333 %tmp.334(%tmp.335, %tmp.337, %tmp.339, %tmp.341);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 332 8 ]
+        [ "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_start" "_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop" ]
+        %fillColor.15 = local;
+        symbol [ fillColor %fillColor.15 332 12 21 ];
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 333 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_333_8_339_8_if_stmt:
+        symbol [ mEfficiency %tmp.343 333 12 23 ];
+        %tmp.343 = getv ? :mEfficiency;
+        %tmp.344 = 80;
+        %tmp.345 = gte %tmp.343 %tmp.344;
+        bf %tmp.345 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_333_8_339_8_if_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_333_8_339_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_333_31_335_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 334 12 ]
+        symbol [ COLOR_GOOD_GREEN %tmp.347 334 24 40 ];
+        %tmp.347 = getv ? :COLOR_GOOD_GREEN;
+        lputv %fillColor.15 %tmp.347;
+        symbol [ fillColor %fillColor.15 334 12 21 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_333_31_335_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_333_8_339_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_333_8_339_8_if_false:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 335 15 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_335_15_339_8_if_stmt:
+        symbol [ mEfficiency %tmp.349 335 19 30 ];
+        %tmp.349 = getv ? :mEfficiency;
+        %tmp.350 = 50;
+        %tmp.351 = gte %tmp.349 %tmp.350;
+        bf %tmp.351 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_335_15_339_8_if_else_false;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_335_15_339_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_335_38_337_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 336 12 ]
+        symbol [ COLOR_WARN_YELLOW %tmp.353 336 24 41 ];
+        %tmp.353 = getv ? :COLOR_WARN_YELLOW;
+        lputv %fillColor.15 %tmp.353;
+        symbol [ fillColor %fillColor.15 336 12 21 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_335_38_337_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_335_15_339_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_335_15_339_8_if_else_false:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_337_15_339_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 338 12 ]
+        symbol [ COLOR_ALERT_RED %tmp.355 338 24 39 ];
+        %tmp.355 = getv ? :COLOR_ALERT_RED;
+        lputv %fillColor.15 %tmp.355;
+        symbol [ fillColor %fillColor.15 338 12 21 ];
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_337_15_339_8_stop:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_335_15_339_8_if_end:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_333_8_339_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 340 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_340_8_343_8_if_stmt:
+        %tmp.356 = lgetv %barFill.14;
+        symbol [ barFill %tmp.356 340 12 19 ];
+        %tmp.357 = 0;
+        %tmp.358 = gt %tmp.356 %tmp.357;
+        bf %tmp.358 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_340_8_343_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_340_8_343_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_340_25_343_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 341 12 ]
+        %tmp.359 = lgetv %dc;
+        symbol [ dc %tmp.359 341 12 14 ];
+        symbol [ setColor %tmp.360 341 15 23 ];
+        %tmp.360 = getv function %tmp.359 :setColor;
+        %tmp.361 = lgetv %fillColor.15;
+        symbol [ fillColor %tmp.361 341 24 33 ];
+        symbol [ Gfx %tmp.362 341 35 38 ];
+        %tmp.362 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.363 341 39 56 ];
+        %tmp.363 = getv %tmp.362 :COLOR_TRANSPARENT;
+        invoke %tmp.359 %tmp.360(%tmp.361, %tmp.363);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 342 12 ]
+        %tmp.364 = lgetv %dc;
+        symbol [ dc %tmp.364 342 12 14 ];
+        symbol [ fillRectangle %tmp.365 342 15 28 ];
+        %tmp.365 = getv function %tmp.364 :fillRectangle;
+        %tmp.366 = lgetv %barX.13;
+        symbol [ barX %tmp.366 342 29 33 ];
+        symbol [ EFF_BAR_Y %tmp.368 342 35 44 ];
+        %tmp.368 = getv ? :EFF_BAR_Y;
+        %tmp.369 = lgetv %barFill.14;
+        symbol [ barFill %tmp.369 342 46 53 ];
+        symbol [ EFF_BAR_H %tmp.371 342 55 64 ];
+        %tmp.371 = getv ? :EFF_BAR_H;
+        invoke %tmp.364 %tmp.365(%tmp.366, %tmp.368, %tmp.369, %tmp.371);
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_340_25_343_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_340_8_343_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_340_8_343_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 346 8 ]
+        %tmp.372 = lgetv %dc;
+        symbol [ dc %tmp.372 346 8 10 ];
+        symbol [ setColor %tmp.373 346 11 19 ];
+        %tmp.373 = getv function %tmp.372 :setColor;
+        symbol [ Gfx %tmp.374 346 20 23 ];
+        %tmp.374 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.375 346 24 35 ];
+        %tmp.375 = getv %tmp.374 :COLOR_WHITE;
+        symbol [ Gfx %tmp.376 346 37 40 ];
+        %tmp.376 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.377 346 41 58 ];
+        %tmp.377 = getv %tmp.376 :COLOR_TRANSPARENT;
+        invoke %tmp.372 %tmp.373(%tmp.375, %tmp.377);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 347 8 ]
+        %tmp.378 = lgetv %dc;
+        symbol [ dc %tmp.378 347 8 10 ];
+        symbol [ drawRectangle %tmp.379 347 11 24 ];
+        %tmp.379 = getv function %tmp.378 :drawRectangle;
+        %tmp.380 = lgetv %barX.13;
+        symbol [ barX %tmp.380 347 25 29 ];
+        symbol [ EFF_BAR_Y %tmp.382 347 31 40 ];
+        %tmp.382 = getv ? :EFF_BAR_Y;
+        symbol [ EFF_BAR_MAX_W %tmp.384 347 42 55 ];
+        %tmp.384 = getv ? :EFF_BAR_MAX_W;
+        symbol [ EFF_BAR_H %tmp.386 347 57 66 ];
+        %tmp.386 = getv ? :EFF_BAR_H;
+        invoke %tmp.378 %tmp.379(%tmp.380, %tmp.382, %tmp.384, %tmp.386);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 349 8 ]
+        %tmp.387 = self;
+        symbol [ _drawDivider %tmp.388 349 8 20 ];
+        %tmp.388 = getv function %tmp.387 :_drawDivider;
+        %tmp.389 = lgetv %dc;
+        symbol [ dc %tmp.389 349 21 23 ];
+        symbol [ DIVIDER_3_Y %tmp.391 349 25 36 ];
+        %tmp.391 = getv ? :DIVIDER_3_Y;
+        %tmp.392 = lgetv %w.1;
+        symbol [ w %tmp.392 349 38 39 ];
+        invoke %tmp.387 %tmp.388(%tmp.389, %tmp.391, %tmp.392);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 354 8 ]
+        %tmp.393 = lgetv %dc;
+        symbol [ dc %tmp.393 354 8 10 ];
+        symbol [ setColor %tmp.394 354 11 19 ];
+        %tmp.394 = getv function %tmp.393 :setColor;
+        symbol [ mAdviceColor %tmp.396 354 20 32 ];
+        %tmp.396 = getv ? :mAdviceColor;
+        symbol [ Gfx %tmp.397 354 34 37 ];
+        %tmp.397 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.398 354 38 55 ];
+        %tmp.398 = getv %tmp.397 :COLOR_TRANSPARENT;
+        invoke %tmp.393 %tmp.394(%tmp.396, %tmp.398);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 355 8 ]
+        %tmp.399 = lgetv %dc;
+        symbol [ dc %tmp.399 355 8 10 ];
+        symbol [ drawText %tmp.400 355 11 19 ];
+        %tmp.400 = getv function %tmp.399 :drawText;
+        %tmp.401 = lgetv %cx.2;
+        symbol [ cx %tmp.401 355 20 22 ];
+        symbol [ ADVICE_Y %tmp.403 355 24 32 ];
+        %tmp.403 = getv ? :ADVICE_Y;
+        symbol [ Gfx %tmp.404 355 34 37 ];
+        %tmp.404 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.405 355 38 48 ];
+        %tmp.405 = getv %tmp.404 :FONT_SMALL;
+        %tmp.406 = self;
+        symbol [ _getAdviceString %tmp.407 356 20 36 ];
+        %tmp.407 = getv function %tmp.406 :_getAdviceString;
+        %tmp.408 = invoke %tmp.406 %tmp.407();
+        symbol [ Gfx %tmp.409 356 40 43 ];
+        %tmp.409 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.410 356 44 63 ];
+        %tmp.410 = getv %tmp.409 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.399 %tmp.400(%tmp.401, %tmp.403, %tmp.405, %tmp.408, %tmp.410);
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_222_26_357_4_stop:
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 362; @symbol_functiondef = [_drawDivider,362,20,32]; @symbol_param<0> = [dc,362,33,35]; @symbol_param<1> = [y,362,37,38]; @symbol_param<2> = [w,362,40,41]; ]
+    protected
+    function _drawDivider(dc, y, w) {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_362_43_365_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 363 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 363 8 10 ];
+        symbol [ setColor %tmp.2 363 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ COLOR_DIVIDER_GRAY %tmp.4 363 20 38 ];
+        %tmp.4 = getv ? :COLOR_DIVIDER_GRAY;
+        symbol [ Gfx %tmp.5 363 40 43 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.6 363 44 61 ];
+        %tmp.6 = getv %tmp.5 :COLOR_TRANSPARENT;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 364 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 364 8 10 ];
+        symbol [ drawLine %tmp.8 364 11 19 ];
+        %tmp.8 = getv function %tmp.7 :drawLine;
+        %tmp.9 = 10;
+        %tmp.10 = lgetv %y;
+        symbol [ y %tmp.10 364 24 25 ];
+        %tmp.11 = lgetv %w;
+        symbol [ w %tmp.11 364 27 28 ];
+        %tmp.12 = 10;
+        %tmp.13 = sub %tmp.11 %tmp.12;
+        %tmp.14 = lgetv %y;
+        symbol [ y %tmp.14 364 35 36 ];
+        invoke %tmp.7 %tmp.8(%tmp.9, %tmp.10, %tmp.13, %tmp.14);
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_362_43_365_4_stop:
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 370; @symbol_functiondef = [_getAdviceString,370,20,36]; ]
+    protected
+    function _getAdviceString() {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_370_39_384_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 371 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_371_8_373_8_if_stmt:
+        symbol [ mAdviceState %tmp.2 371 12 24 ];
+        %tmp.2 = getv ? :mAdviceState;
+        symbol [ ADVICE_SLOW_DOWN %tmp.4 371 28 44 ];
+        %tmp.4 = getv ? :ADVICE_SLOW_DOWN;
+        %tmp.5 = eq %tmp.2 %tmp.4;
+        bf %tmp.5 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_371_8_373_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_371_8_373_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_371_46_373_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 372 12 ]
+        symbol [ Ui %tmp.6 372 19 21 ];
+        %tmp.6 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.7 372 22 34 ];
+        %tmp.7 = getv function %tmp.6 :loadResource;
+        symbol [ Rez %tmp.9 372 35 38 ];
+        %tmp.9 = getv ? :Rez;
+        symbol [ Strings %tmp.10 372 39 46 ];
+        %tmp.10 = getv %tmp.9 :Strings;
+        symbol [ advice_slow_down %tmp.11 372 47 63 ];
+        %tmp.11 = getv %tmp.10 :advice_slow_down;
+        %tmp.12 = invoke %tmp.6 %tmp.7(%tmp.11);
+        ret %tmp.12;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_371_46_373_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_371_8_373_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_371_8_373_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 374 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_374_8_376_8_if_stmt:
+        symbol [ mAdviceState %tmp.14 374 12 24 ];
+        %tmp.14 = getv ? :mAdviceState;
+        symbol [ ADVICE_SPEED_UP %tmp.16 374 28 43 ];
+        %tmp.16 = getv ? :ADVICE_SPEED_UP;
+        %tmp.17 = eq %tmp.14 %tmp.16;
+        bf %tmp.17 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_374_8_376_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_374_8_376_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_374_45_376_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 375 12 ]
+        symbol [ Ui %tmp.18 375 19 21 ];
+        %tmp.18 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.19 375 22 34 ];
+        %tmp.19 = getv function %tmp.18 :loadResource;
+        symbol [ Rez %tmp.21 375 35 38 ];
+        %tmp.21 = getv ? :Rez;
+        symbol [ Strings %tmp.22 375 39 46 ];
+        %tmp.22 = getv %tmp.21 :Strings;
+        symbol [ advice_speed_up %tmp.23 375 47 62 ];
+        %tmp.23 = getv %tmp.22 :advice_speed_up;
+        %tmp.24 = invoke %tmp.18 %tmp.19(%tmp.23);
+        ret %tmp.24;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_374_45_376_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_374_8_376_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_374_8_376_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 377 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_377_8_379_8_if_stmt:
+        symbol [ mAdviceState %tmp.26 377 12 24 ];
+        %tmp.26 = getv ? :mAdviceState;
+        symbol [ ADVICE_CADENCE_LOW %tmp.28 377 28 46 ];
+        %tmp.28 = getv ? :ADVICE_CADENCE_LOW;
+        %tmp.29 = eq %tmp.26 %tmp.28;
+        bf %tmp.29 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_377_8_379_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_377_8_379_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_377_48_379_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 378 12 ]
+        symbol [ Ui %tmp.30 378 19 21 ];
+        %tmp.30 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.31 378 22 34 ];
+        %tmp.31 = getv function %tmp.30 :loadResource;
+        symbol [ Rez %tmp.33 378 35 38 ];
+        %tmp.33 = getv ? :Rez;
+        symbol [ Strings %tmp.34 378 39 46 ];
+        %tmp.34 = getv %tmp.33 :Strings;
+        symbol [ advice_increase_cadence %tmp.35 378 47 70 ];
+        %tmp.35 = getv %tmp.34 :advice_increase_cadence;
+        %tmp.36 = invoke %tmp.30 %tmp.31(%tmp.35);
+        ret %tmp.36;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_377_48_379_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_377_8_379_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_377_8_379_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 380 8 ]
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_380_8_382_8_if_stmt:
+        symbol [ mAdviceState %tmp.38 380 12 24 ];
+        %tmp.38 = getv ? :mAdviceState;
+        symbol [ ADVICE_GOOD_FORM %tmp.40 380 28 44 ];
+        %tmp.40 = getv ? :ADVICE_GOOD_FORM;
+        %tmp.41 = eq %tmp.38 %tmp.40;
+        bf %tmp.41 @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_380_8_382_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_380_8_382_8_if_true:
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_380_46_382_8_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 381 12 ]
+        symbol [ Ui %tmp.42 381 19 21 ];
+        %tmp.42 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.43 381 22 34 ];
+        %tmp.43 = getv function %tmp.42 :loadResource;
+        symbol [ Rez %tmp.45 381 35 38 ];
+        %tmp.45 = getv ? :Rez;
+        symbol [ Strings %tmp.46 381 39 46 ];
+        %tmp.46 = getv %tmp.45 :Strings;
+        symbol [ advice_good_form %tmp.47 381 47 63 ];
+        %tmp.47 = getv %tmp.46 :advice_good_form;
+        %tmp.48 = invoke %tmp.42 %tmp.43(%tmp.47);
+        ret %tmp.48;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_380_46_382_8_stop:
+        goto @_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_380_8_382_8_if_end;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_380_8_382_8_if_end:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" 383 8 ]
+        symbol [ Ui %tmp.49 383 15 17 ];
+        %tmp.49 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.50 383 18 30 ];
+        %tmp.50 = getv function %tmp.49 :loadResource;
+        symbol [ Rez %tmp.52 383 31 34 ];
+        %tmp.52 = getv ? :Rez;
+        symbol [ Strings %tmp.53 383 35 42 ];
+        %tmp.53 = getv %tmp.52 :Strings;
+        symbol [ advice_maintain %tmp.54 383 43 58 ];
+        %tmp.54 = getv %tmp.53 :advice_maintain;
+        %tmp.55 = invoke %tmp.49 %tmp.50(%tmp.54);
+        ret %tmp.55;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerView_mc_370_39_384_4_stop:
+    }
+}
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc"; @line = 12; ]
+<init> {
+}

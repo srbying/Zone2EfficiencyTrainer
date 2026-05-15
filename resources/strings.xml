@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<resources>
+    <!-- Application display name -->
+    <string id="app_name">Zone 2 Trainer</string>
+
+    <!-- Advice engine messages -->
+    <string id="advice_slow_down">Slow Down</string>
+    <string id="advice_speed_up">Speed Up</string>
+    <string id="advice_increase_cadence">Increase Cadence</string>
+    <string id="advice_good_form">Good Form!</string>
+    <string id="advice_maintain">Maintain Pace</string>
+
+    <!-- Section labels -->
+    <string id="label_hr">HR</string>
+    <string id="label_pace">Pace</string>
+    <string id="label_cadence">Cadence</string>
+    <string id="label_efficiency">Efficiency</string>
+
+    <!-- No-data placeholders -->
+    <string id="no_data">--</string>
+    <string id="no_pace">--:--</string>
+</resources>

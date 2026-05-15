@@ -1,0 +1,26 @@
+import Toybox.Lang;
+using Toybox.WatchUi;
+using Toybox.WatchUi as Ui;
+using Toybox.Graphics;
+using Toybox.Graphics as Gfx;
+
+module Rez {
+    module Drawables {
+        (:initialized) var launcher_icon as ResourceId;
+    } // Drawables
+
+    module Strings {
+        (:initialized) var advice_good_form as ResourceId;
+        (:initialized) var app_name as ResourceId;
+        (:initialized) var advice_increase_cadence as ResourceId;
+        (:initialized) var label_pace as ResourceId;
+        (:initialized) var label_efficiency as ResourceId;
+        (:initialized) var advice_slow_down as ResourceId;
+        (:initialized) var advice_maintain as ResourceId;
+        (:initialized) var no_pace as ResourceId;
+        (:initialized) var no_data as ResourceId;
+        (:initialized) var advice_speed_up as ResourceId;
+        (:initialized) var label_cadence as ResourceId;
+        (:initialized) var label_hr as ResourceId;
+    } // Strings
+} // Rez

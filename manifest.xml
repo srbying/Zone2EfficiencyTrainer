@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!--
+    Zone 2 Efficiency Trainer - App Manifest
+    Target Device : Garmin Fenix 5X (240x240 round display)
+    SDK Min       : 3.0.0
+    App Type      : DataField (runs inside an activity)
+-->
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application entry="Zone2EfficiencyTrainerApp" id="3a7bf92e-1c4d-4e8f-b6a0-2d5f8c1e9a3b" launcherIcon="@Drawables.launcher_icon" minSdkVersion="3.0.0" name="@Strings.app_name" type="datafield" version="1.0.0">
+        <!-- Target device(s) -->
+        <iq:products>
+            <iq:product id="fenix5x"/>
+            <iq:product id="fenix5xplus"/>
+        </iq:products>
+        <!-- Supported languages -->
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>

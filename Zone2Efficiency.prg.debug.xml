@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/gen/006-B2604-00/source/Rez.mcgen" id="1" lineNum="7" parent="globals/Rez" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="2" lineNum="9" parent="globals/Zone2EfficiencyTrainerApp" pc="268435484" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="3" lineNum="46" parent="globals/Zone2EfficiencyTrainerView" pc="268435503" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" id="4" lineNum="8" parent="globals/Zone2EfficiencyTrainerDelegate" pc="268435522" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="5" lineNum="18" parent="globals/Zone2EfficiencyTrainerApp" pc="268435541" symbol="onStart"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="6" lineNum="35" parent="globals/Zone2EfficiencyTrainerApp" pc="268435544" symbol="onSettingsChanged"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="6" lineNum="36" parent="globals/Zone2EfficiencyTrainerApp" pc="268435546" symbol="onSettingsChanged"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="6" lineNum="37" parent="globals/Zone2EfficiencyTrainerApp" pc="268435559" symbol="onSettingsChanged"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="7" lineNum="28" parent="globals/Zone2EfficiencyTrainerApp" pc="268435581" symbol="getInitialView"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="7" lineNum="29" parent="globals/Zone2EfficiencyTrainerApp" pc="268435583" symbol="getInitialView"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="7" lineNum="30" parent="globals/Zone2EfficiencyTrainerApp" pc="268435613" symbol="getInitialView"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="8" lineNum="14" parent="globals/Zone2EfficiencyTrainerApp" pc="268435636" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="8" lineNum="15" parent="globals/Zone2EfficiencyTrainerApp" pc="268435638" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerApp.mc" id="9" lineNum="22" parent="globals/Zone2EfficiencyTrainerApp" pc="268435657" symbol="onStop"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="193" parent="globals/Zone2EfficiencyTrainerView" pc="268435660" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="194" parent="globals/Zone2EfficiencyTrainerView" pc="268435664" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="195" parent="globals/Zone2EfficiencyTrainerView" pc="268435671" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="196" parent="globals/Zone2EfficiencyTrainerView" pc="268435678" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="198" parent="globals/Zone2EfficiencyTrainerView" pc="268435685" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="199" parent="globals/Zone2EfficiencyTrainerView" pc="268435698" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="202" parent="globals/Zone2EfficiencyTrainerView" pc="268435744" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="203" parent="globals/Zone2EfficiencyTrainerView" pc="268435757" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="206" parent="globals/Zone2EfficiencyTrainerView" pc="268435791" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="207" parent="globals/Zone2EfficiencyTrainerView" pc="268435821" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="208" parent="globals/Zone2EfficiencyTrainerView" pc="268435858" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="208" parent="globals/Zone2EfficiencyTrainerView" pc="268435869" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="209" parent="globals/Zone2EfficiencyTrainerView" pc="268435879" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="209" parent="globals/Zone2EfficiencyTrainerView" pc="268435890" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="210" parent="globals/Zone2EfficiencyTrainerView" pc="268435900" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="213" parent="globals/Zone2EfficiencyTrainerView" pc="268435913" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="214" parent="globals/Zone2EfficiencyTrainerView" pc="268435929" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="214" parent="globals/Zone2EfficiencyTrainerView" pc="268435940" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="215" parent="globals/Zone2EfficiencyTrainerView" pc="268435950" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="215" parent="globals/Zone2EfficiencyTrainerView" pc="268435961" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="10" lineNum="217" parent="globals/Zone2EfficiencyTrainerView" pc="268435971" symbol="_updateEfficiency"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="11" lineNum="365" parent="globals/Zone2EfficiencyTrainerView" pc="268435991" symbol="_drawDivider"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="11" lineNum="366" parent="globals/Zone2EfficiencyTrainerView" pc="268435993" symbol="_drawDivider"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="11" lineNum="367" parent="globals/Zone2EfficiencyTrainerView" pc="268436015" symbol="_drawDivider"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="12" lineNum="373" parent="globals/Zone2EfficiencyTrainerView" pc="268436045" symbol="_getAdviceString"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="12" lineNum="374" parent="globals/Zone2EfficiencyTrainerView" pc="268436047" symbol="_getAdviceString"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="12" lineNum="375" parent="globals/Zone2EfficiencyTrainerView" pc="268436064" symbol="_getAdviceString"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="12" lineNum="377" parent="globals/Zone2EfficiencyTrainerView" pc="268436107" symbol="_getAdviceString"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="12" lineNum="378" parent="globals/Zone2EfficiencyTrainerView" pc="268436124" symbol="_getAdviceString"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="12" lineNum="380" parent="globals/Zone2EfficiencyTrainerView" pc="268436167" symbol="_getAdviceString"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="12" lineNum="381" parent="globals/Zone2EfficiencyTrainerView" pc="268436184" symbol="_getAdviceString"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="12" lineNum="383" parent="globals/Zone2EfficiencyTrainerView" pc="268436227" symbol="_getAdviceString"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="12" lineNum="384" parent="globals/Zone2EfficiencyTrainerView" pc="268436244" symbol="_getAdviceString"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="12" lineNum="386" parent="globals/Zone2EfficiencyTrainerView" pc="268436287" symbol="_getAdviceString"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="83" parent="globals/Zone2EfficiencyTrainerView" pc="268436327" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="84" parent="globals/Zone2EfficiencyTrainerView" pc="268436331" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="85" parent="globals/Zone2EfficiencyTrainerView" pc="268436348" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="85" parent="globals/Zone2EfficiencyTrainerView" pc="268436354" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="87" parent="globals/Zone2EfficiencyTrainerView" pc="268436358" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="88" parent="globals/Zone2EfficiencyTrainerView" pc="268436376" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="88" parent="globals/Zone2EfficiencyTrainerView" pc="268436394" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="90" parent="globals/Zone2EfficiencyTrainerView" pc="268436407" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="91" parent="globals/Zone2EfficiencyTrainerView" pc="268436425" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="91" parent="globals/Zone2EfficiencyTrainerView" pc="268436443" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="94" parent="globals/Zone2EfficiencyTrainerView" pc="268436456" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="95" parent="globals/Zone2EfficiencyTrainerView" pc="268436476" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="96" parent="globals/Zone2EfficiencyTrainerView" pc="268436489" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="99" parent="globals/Zone2EfficiencyTrainerView" pc="268436505" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="100" parent="globals/Zone2EfficiencyTrainerView" pc="268436523" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="13" lineNum="100" parent="globals/Zone2EfficiencyTrainerView" pc="268436552" symbol="loadSettings"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="109" parent="globals/Zone2EfficiencyTrainerView" pc="268436566" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="110" parent="globals/Zone2EfficiencyTrainerView" pc="268436570" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="113" parent="globals/Zone2EfficiencyTrainerView" pc="268436582" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="114" parent="globals/Zone2EfficiencyTrainerView" pc="268436606" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="116" parent="globals/Zone2EfficiencyTrainerView" pc="268436625" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="120" parent="globals/Zone2EfficiencyTrainerView" pc="268436634" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="123" parent="globals/Zone2EfficiencyTrainerView" pc="268436675" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="124" parent="globals/Zone2EfficiencyTrainerView" pc="268436700" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="126" parent="globals/Zone2EfficiencyTrainerView" pc="268436728" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="130" parent="globals/Zone2EfficiencyTrainerView" pc="268436737" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="131" parent="globals/Zone2EfficiencyTrainerView" pc="268436761" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="133" parent="globals/Zone2EfficiencyTrainerView" pc="268436780" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="136" parent="globals/Zone2EfficiencyTrainerView" pc="268436789" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="14" lineNum="137" parent="globals/Zone2EfficiencyTrainerView" pc="268436801" symbol="compute"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="64" parent="globals/Zone2EfficiencyTrainerView" pc="268436814" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="65" parent="globals/Zone2EfficiencyTrainerView" pc="268436816" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="67" parent="globals/Zone2EfficiencyTrainerView" pc="268436834" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="68" parent="globals/Zone2EfficiencyTrainerView" pc="268436843" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="69" parent="globals/Zone2EfficiencyTrainerView" pc="268436852" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="70" parent="globals/Zone2EfficiencyTrainerView" pc="268436861" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="71" parent="globals/Zone2EfficiencyTrainerView" pc="268436874" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="72" parent="globals/Zone2EfficiencyTrainerView" pc="268436887" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="73" parent="globals/Zone2EfficiencyTrainerView" pc="268436900" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="74" parent="globals/Zone2EfficiencyTrainerView" pc="268436913" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="15" lineNum="75" parent="globals/Zone2EfficiencyTrainerView" pc="268436926" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="150" parent="globals/Zone2EfficiencyTrainerView" pc="268436940" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="151" parent="globals/Zone2EfficiencyTrainerView" pc="268436944" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="152" parent="globals/Zone2EfficiencyTrainerView" pc="268436954" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="154" parent="globals/Zone2EfficiencyTrainerView" pc="268436964" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="155" parent="globals/Zone2EfficiencyTrainerView" pc="268436985" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="156" parent="globals/Zone2EfficiencyTrainerView" pc="268436998" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="157" parent="globals/Zone2EfficiencyTrainerView" pc="268437011" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="160" parent="globals/Zone2EfficiencyTrainerView" pc="268437015" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="161" parent="globals/Zone2EfficiencyTrainerView" pc="268437049" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="162" parent="globals/Zone2EfficiencyTrainerView" pc="268437062" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="163" parent="globals/Zone2EfficiencyTrainerView" pc="268437075" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="166" parent="globals/Zone2EfficiencyTrainerView" pc="268437079" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="168" parent="globals/Zone2EfficiencyTrainerView" pc="268437132" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="169" parent="globals/Zone2EfficiencyTrainerView" pc="268437145" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="170" parent="globals/Zone2EfficiencyTrainerView" pc="268437158" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="173" parent="globals/Zone2EfficiencyTrainerView" pc="268437162" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="175" parent="globals/Zone2EfficiencyTrainerView" pc="268437215" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="176" parent="globals/Zone2EfficiencyTrainerView" pc="268437228" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="177" parent="globals/Zone2EfficiencyTrainerView" pc="268437241" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="180" parent="globals/Zone2EfficiencyTrainerView" pc="268437245" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="16" lineNum="181" parent="globals/Zone2EfficiencyTrainerView" pc="268437258" symbol="_updateAdvice"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="225" parent="globals/Zone2EfficiencyTrainerView" pc="268437272" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="226" parent="globals/Zone2EfficiencyTrainerView" pc="268437276" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="227" parent="globals/Zone2EfficiencyTrainerView" pc="268437289" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="230" parent="globals/Zone2EfficiencyTrainerView" pc="268437299" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="231" parent="globals/Zone2EfficiencyTrainerView" pc="268437321" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="237" parent="globals/Zone2EfficiencyTrainerView" pc="268437333" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="238" parent="globals/Zone2EfficiencyTrainerView" pc="268437366" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="239" parent="globals/Zone2EfficiencyTrainerView" pc="268437376" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="240" parent="globals/Zone2EfficiencyTrainerView" pc="268437409" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="242" parent="globals/Zone2EfficiencyTrainerView" pc="268437419" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="246" parent="globals/Zone2EfficiencyTrainerView" pc="268437426" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="247" parent="globals/Zone2EfficiencyTrainerView" pc="268437448" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="253" parent="globals/Zone2EfficiencyTrainerView" pc="268437516" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="254" parent="globals/Zone2EfficiencyTrainerView" pc="268437529" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="256" parent="globals/Zone2EfficiencyTrainerView" pc="268437575" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="259" parent="globals/Zone2EfficiencyTrainerView" pc="268437640" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="260" parent="globals/Zone2EfficiencyTrainerView" pc="268437659" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="263" parent="globals/Zone2EfficiencyTrainerView" pc="268437690" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="268" parent="globals/Zone2EfficiencyTrainerView" pc="268437711" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="269" parent="globals/Zone2EfficiencyTrainerView" pc="268437721" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="272" parent="globals/Zone2EfficiencyTrainerView" pc="268437734" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="273" parent="globals/Zone2EfficiencyTrainerView" pc="268437756" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="276" parent="globals/Zone2EfficiencyTrainerView" pc="268437782" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="277" parent="globals/Zone2EfficiencyTrainerView" pc="268437804" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="283" parent="globals/Zone2EfficiencyTrainerView" pc="268437872" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="284" parent="globals/Zone2EfficiencyTrainerView" pc="268437885" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="285" parent="globals/Zone2EfficiencyTrainerView" pc="268437901" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="286" parent="globals/Zone2EfficiencyTrainerView" pc="268437917" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="288" parent="globals/Zone2EfficiencyTrainerView" pc="268437956" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="290" parent="globals/Zone2EfficiencyTrainerView" pc="268437997" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="291" parent="globals/Zone2EfficiencyTrainerView" pc="268438019" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="295" parent="globals/Zone2EfficiencyTrainerView" pc="268438050" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="296" parent="globals/Zone2EfficiencyTrainerView" pc="268438072" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="303" parent="globals/Zone2EfficiencyTrainerView" pc="268438140" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="304" parent="globals/Zone2EfficiencyTrainerView" pc="268438153" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="305" parent="globals/Zone2EfficiencyTrainerView" pc="268438172" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="309" parent="globals/Zone2EfficiencyTrainerView" pc="268438207" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="310" parent="globals/Zone2EfficiencyTrainerView" pc="268438248" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="312" parent="globals/Zone2EfficiencyTrainerView" pc="268438255" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="313" parent="globals/Zone2EfficiencyTrainerView" pc="268438274" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="316" parent="globals/Zone2EfficiencyTrainerView" pc="268438305" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="321" parent="globals/Zone2EfficiencyTrainerView" pc="268438326" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="323" parent="globals/Zone2EfficiencyTrainerView" pc="268438397" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="324" parent="globals/Zone2EfficiencyTrainerView" pc="268438419" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="327" parent="globals/Zone2EfficiencyTrainerView" pc="268438450" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="328" parent="globals/Zone2EfficiencyTrainerView" pc="268438466" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="331" parent="globals/Zone2EfficiencyTrainerView" pc="268438488" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="332" parent="globals/Zone2EfficiencyTrainerView" pc="268438510" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="336" parent="globals/Zone2EfficiencyTrainerView" pc="268438539" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="337" parent="globals/Zone2EfficiencyTrainerView" pc="268438556" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="338" parent="globals/Zone2EfficiencyTrainerView" pc="268438566" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="339" parent="globals/Zone2EfficiencyTrainerView" pc="268438583" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="341" parent="globals/Zone2EfficiencyTrainerView" pc="268438593" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="343" parent="globals/Zone2EfficiencyTrainerView" pc="268438600" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="344" parent="globals/Zone2EfficiencyTrainerView" pc="268438611" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="345" parent="globals/Zone2EfficiencyTrainerView" pc="268438630" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="349" parent="globals/Zone2EfficiencyTrainerView" pc="268438659" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="350" parent="globals/Zone2EfficiencyTrainerView" pc="268438681" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="352" parent="globals/Zone2EfficiencyTrainerView" pc="268438710" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="357" parent="globals/Zone2EfficiencyTrainerView" pc="268438731" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerView.mc" id="17" lineNum="358" parent="globals/Zone2EfficiencyTrainerView" pc="268438756" symbol="onUpdate"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" id="18" lineNum="22" parent="globals/Zone2EfficiencyTrainerDelegate" pc="268438797" symbol="onBack"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" id="18" lineNum="23" parent="globals/Zone2EfficiencyTrainerDelegate" pc="268438799" symbol="onBack"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" id="19" lineNum="12" parent="globals/Zone2EfficiencyTrainerDelegate" pc="268438802" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" id="19" lineNum="13" parent="globals/Zone2EfficiencyTrainerDelegate" pc="268438804" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" id="19" lineNum="14" parent="globals/Zone2EfficiencyTrainerDelegate" pc="268438822" symbol="initialize"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" id="20" lineNum="27" parent="globals/Zone2EfficiencyTrainerDelegate" pc="268438833" symbol="onTap"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" id="20" lineNum="28" parent="globals/Zone2EfficiencyTrainerDelegate" pc="268438835" symbol="onTap"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" id="21" lineNum="18" parent="globals/Zone2EfficiencyTrainerDelegate" pc="268438838" symbol="onKey"/>
+        <entry filename="/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" id="21" lineNum="19" parent="globals/Zone2EfficiencyTrainerDelegate" pc="268438840" symbol="onKey"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry field="true" id="18" symbol="mHeartRate"/>
+        <entry field="true" id="24" symbol="advice_good_form"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="25" symbol="advice_increase_cadence"/>
+        <entry field="true" id="32" symbol="label_hr"/>
+        <entry id="8389683" method="true" symbol="onSettingsChanged"/>
+        <entry id="10" method="true" symbol="_getAdviceString"/>
+        <entry field="true" id="20" symbol="mTargetPace"/>
+        <entry field="true" id="29" symbol="app_name"/>
+        <entry id="6" object="true" symbol="Zone2EfficiencyTrainerDelegate"/>
+        <entry field="true" id="17" symbol="mEfficiency"/>
+        <entry id="11" method="true" symbol="_updateAdvice"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="26" symbol="advice_maintain"/>
+        <entry field="true" id="8" symbol="mView"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8388631" module="true" symbol="Activity"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="8389081" method="true" symbol="onBack"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry field="true" id="28" symbol="advice_speed_up"/>
+        <entry field="true" id="8388738" symbol="currentSpeed"/>
+        <entry id="8389137" method="true" symbol="compute"/>
+        <entry id="8389098" method="true" symbol="onTap"/>
+        <entry field="true" id="35" symbol="no_pace"/>
+        <entry field="true" id="16" symbol="mCadence"/>
+        <entry field="true" id="23" symbol="launcher_icon"/>
+        <entry id="9" method="true" symbol="_drawDivider"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry field="true" id="34" symbol="no_data"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="27" symbol="advice_slow_down"/>
+        <entry field="true" id="14" symbol="mAdviceColor"/>
+        <entry field="true" id="30" symbol="label_cadence"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry field="true" id="19" symbol="mPaceSecs"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="15" symbol="mAdviceState"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry field="true" id="8388960" symbol="heartRate"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="5" object="true" symbol="Zone2EfficiencyTrainerApp"/>
+        <entry field="true" id="21" symbol="mZone2High"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry field="true" id="31" symbol="label_efficiency"/>
+        <entry id="8389097" method="true" symbol="onKey"/>
+        <entry field="true" id="8388750" symbol="currentCadence"/>
+        <entry id="7" object="true" symbol="Zone2EfficiencyTrainerView"/>
+        <entry id="13" method="true" symbol="loadSettings"/>
+        <entry id="12" method="true" symbol="_updateEfficiency"/>
+        <entry field="true" id="33" symbol="label_pace"/>
+        <entry field="true" id="22" symbol="mZone2Low"/>
+    </symbolTable>
+    <localVars>
+        <entry endPc="268435989" name="hrScore" stackId="1" startPc="268435664"/>
+        <entry endPc="268435989" name="cadScore" stackId="2" startPc="268435664"/>
+        <entry endPc="268435989" name="paceScore" stackId="3" startPc="268435664"/>
+        <entry endPc="268435909" name="ps" stackId="4" startPc="268435821"/>
+        <entry endPc="268435989" name="raw" stackId="5" startPc="268435664"/>
+        <entry arg="true" endPc="268436044" name="dc" stackId="1" startPc="268435991"/>
+        <entry arg="true" endPc="268436044" name="y" stackId="2" startPc="268435991"/>
+        <entry arg="true" endPc="268436044" name="w" stackId="3" startPc="268435991"/>
+        <entry endPc="268436564" name="app" stackId="1" startPc="268436331"/>
+        <entry endPc="268436564" name="low" stackId="2" startPc="268436331"/>
+        <entry endPc="268436564" name="high" stackId="3" startPc="268436331"/>
+        <entry endPc="268436564" name="pace" stackId="4" startPc="268436331"/>
+        <entry arg="true" endPc="268436813" name="info" stackId="1" startPc="268436566"/>
+        <entry endPc="268436724" name="speedMs" stackId="2" startPc="268436675"/>
+        <entry endPc="268437270" name="hr" stackId="1" startPc="268436944"/>
+        <entry endPc="268437270" name="cad" stackId="2" startPc="268436944"/>
+        <entry arg="true" endPc="268438796" name="dc" stackId="1" startPc="268437272"/>
+        <entry endPc="268438795" name="w" stackId="2" startPc="268437276"/>
+        <entry endPc="268438795" name="cx" stackId="3" startPc="268437276"/>
+        <entry endPc="268438795" name="hrColor" stackId="4" startPc="268437276"/>
+        <entry endPc="268438795" name="hrValStr" stackId="5" startPc="268437276"/>
+        <entry endPc="268438795" name="leftCX" stackId="6" startPc="268437276"/>
+        <entry endPc="268438795" name="rightCX" stackId="7" startPc="268437276"/>
+        <entry endPc="268438795" name="paceStr" stackId="8" startPc="268437276"/>
+        <entry endPc="268437952" name="mins" stackId="9" startPc="268437885"/>
+        <entry endPc="268437952" name="secs" stackId="10" startPc="268437885"/>
+        <entry endPc="268438795" name="cadStr" stackId="11" startPc="268437276"/>
+        <entry endPc="268438795" name="cadColor" stackId="12" startPc="268437276"/>
+        <entry endPc="268438795" name="effLabel" stackId="13" startPc="268437276"/>
+        <entry endPc="268438795" name="barX" stackId="14" startPc="268437276"/>
+        <entry endPc="268438795" name="barFill" stackId="15" startPc="268437276"/>
+        <entry endPc="268438795" name="fillColor" stackId="16" startPc="268437276"/>
+        <entry arg="true" endPc="268438832" name="view" stackId="1" startPc="268438802"/>
+        <entry arg="true" endPc="268438837" name="clickEvent" stackId="1" startPc="268438833"/>
+        <entry arg="true" endPc="268438842" name="keyEvent" stackId="1" startPc="268438838"/>
+    </localVars>
+    <deviceInfo deviceVersion="8fc30743a4191ec19bcafa28e3ffcc2b5a958a17" partNumber="006-B2604-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="label_pace"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="advice_speed_up"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="advice_increase_cadence"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="launcher_icon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="label_hr"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="no_data"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="label_efficiency"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="advice_good_form"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="label_cadence"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="no_pace"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="advice_maintain"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="advice_slow_down"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="app_name"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="55" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/Rez" offset="126" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/Zone2EfficiencyTrainerApp" offset="173" parentId="globals" symbolId="Zone2EfficiencyTrainerApp" type="class"/>
+        <dataEntry label="globals/Zone2EfficiencyTrainerView" offset="260" parentId="globals" symbolId="Zone2EfficiencyTrainerView" type="class"/>
+        <dataEntry label="globals/Zone2EfficiencyTrainerDelegate" offset="435" parentId="globals" symbolId="Zone2EfficiencyTrainerDelegate" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="514" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="553" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435483" name="&lt;init&gt;" parent="Rez" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435502" name="&lt;init&gt;" parent="Zone2EfficiencyTrainerApp" startPc="268435484">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435521" name="&lt;init&gt;" parent="Zone2EfficiencyTrainerView" startPc="268435503">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435540" name="&lt;init&gt;" parent="Zone2EfficiencyTrainerDelegate" startPc="268435522">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435543" name="onStart" parent="Zone2EfficiencyTrainerApp" startPc="268435541">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435580" name="onSettingsChanged" parent="Zone2EfficiencyTrainerApp" startPc="268435544">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435635" name="getInitialView" parent="Zone2EfficiencyTrainerApp" startPc="268435581">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435656" name="initialize" parent="Zone2EfficiencyTrainerApp" startPc="268435636">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435659" name="onStop" parent="Zone2EfficiencyTrainerApp" startPc="268435657">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268435990" name="_updateEfficiency" parent="Zone2EfficiencyTrainerView" startPc="268435660">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268436044" name="_drawDivider" parent="Zone2EfficiencyTrainerView" startPc="268435991">
+            <param id="dc"/>
+            <param id="y"/>
+            <param id="w"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268436326" name="_getAdviceString" parent="Zone2EfficiencyTrainerView" startPc="268436045">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436565" name="loadSettings" parent="Zone2EfficiencyTrainerView" startPc="268436327">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436813" name="compute" parent="Zone2EfficiencyTrainerView" startPc="268436566">
+            <param id="info"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436939" name="initialize" parent="Zone2EfficiencyTrainerView" startPc="268436814">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="protected" endPc="268437271" name="_updateAdvice" parent="Zone2EfficiencyTrainerView" startPc="268436940">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438796" name="onUpdate" parent="Zone2EfficiencyTrainerView" startPc="268437272">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438801" name="onBack" parent="Zone2EfficiencyTrainerDelegate" startPc="268438797">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438832" name="initialize" parent="Zone2EfficiencyTrainerDelegate" startPc="268438802">
+            <param id="view"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438837" name="onTap" parent="Zone2EfficiencyTrainerDelegate" startPc="268438833">
+            <param id="clickEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438842" name="onKey" parent="Zone2EfficiencyTrainerDelegate" startPc="268438838">
+            <param id="keyEvent"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

@@ -1,0 +1,58 @@
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc"; @line = 6; @symbol_usingdef<0> = [Toybox,6,6,12]; @symbol_usingdef<1> = [WatchUi,6,13,20]; @symbol_usingAlias = [Ui,6,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc"; @line = 8; @symbol_classdef = [Zone2EfficiencyTrainerDelegate,8,6,36]; @symbol_extends<0> = [Ui,8,45,47]; @symbol_extends<1> = [BehaviorDelegate,8,48,64]; ]
+class Zone2EfficiencyTrainerDelegate extends Ui.BehaviorDelegate {
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc"; @line = 8; ]
+    <init> {
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc"; @line = 8; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc"; @line = 10; @position = 15; @symbol_vardef = [mView,10,15,20]; ]
+    protected
+    var mView;
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc"; @line = 12; @symbol_functiondef = [initialize,12,13,23]; @symbol_param<0> = [view,12,24,28]; ]
+    function initialize(view) as Void {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerDelegate_mc_12_30_15_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" 13 8 ]
+        symbol [ BehaviorDelegate %tmp.2 13 8 24 ];
+        %tmp.2 = getv ? :BehaviorDelegate;
+        symbol [ initialize %tmp.3 13 25 35 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" 14 8 ]
+        %tmp.4 = lgetv %view;
+        symbol [ view %tmp.4 14 16 20 ];
+        symbol [ mView ? 14 8 13 ];
+        putv self :mView %tmp.4;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerDelegate_mc_12_30_15_4_stop:
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc"; @line = 18; @symbol_functiondef = [onKey,18,13,18]; @symbol_param<0> = [keyEvent,18,19,27]; ]
+    function onKey(keyEvent) {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerDelegate_mc_18_29_20_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" 19 8 ]
+        %tmp.1 = false;
+        ret %tmp.1;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerDelegate_mc_18_29_20_4_stop:
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc"; @line = 22; @symbol_functiondef = [onBack,22,13,19]; ]
+    function onBack() {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerDelegate_mc_22_22_24_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" 23 8 ]
+        %tmp.1 = false;
+        ret %tmp.1;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerDelegate_mc_22_22_24_4_stop:
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc"; @line = 27; @symbol_functiondef = [onTap,27,13,18]; @symbol_param<0> = [clickEvent,27,19,29]; ]
+    function onTap(clickEvent) {
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerDelegate_mc_27_31_29_4_start:
+[ "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc" 28 8 ]
+        %tmp.1 = false;
+        ret %tmp.1;
+_Users_stevenbyington_Desktop_Zone2EfficiencyTrainer_source_Zone2EfficiencyTrainerDelegate_mc_27_31_29_4_stop:
+    }
+}
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/source/Zone2EfficiencyTrainerDelegate.mc"; @line = 6; ]
+<init> {
+}

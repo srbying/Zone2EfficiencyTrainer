@@ -1,0 +1,57 @@
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [WatchUi,3,13,20]; @symbol_usingAlias = [Ui,3,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Graphics,4,13,21]; ]
+using Toybox.Graphics;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Graphics,5,13,21]; @symbol_usingAlias = [Gfx,5,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 7; @symbol_moduledef = [Rez,7,7,10]; ]
+module Rez {
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 8; @symbol_moduledef = [Drawables,8,11,20]; ]
+    module Drawables {
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 9; @position = 27; initialized = true; @symbol_vardef = [launcher_icon,9,27,40]; @symbol_type<0> = [ResourceId,9,44,54]; ]
+        var launcher_icon as ResourceId;
+    }
+    [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 12; @symbol_moduledef = [Strings,12,11,18]; ]
+    module Strings {
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 12; ]
+        <init> {
+        }
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 13; @position = 27; initialized = true; @symbol_vardef = [advice_good_form,13,27,43]; @symbol_type<0> = [ResourceId,13,47,57]; ]
+        var advice_good_form as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 14; @position = 27; initialized = true; @symbol_vardef = [app_name,14,27,35]; @symbol_type<0> = [ResourceId,14,39,49]; ]
+        var app_name as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 15; @position = 27; initialized = true; @symbol_vardef = [advice_increase_cadence,15,27,50]; @symbol_type<0> = [ResourceId,15,54,64]; ]
+        var advice_increase_cadence as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 16; @position = 27; initialized = true; @symbol_vardef = [label_pace,16,27,37]; @symbol_type<0> = [ResourceId,16,41,51]; ]
+        var label_pace as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 17; @position = 27; initialized = true; @symbol_vardef = [label_efficiency,17,27,43]; @symbol_type<0> = [ResourceId,17,47,57]; ]
+        var label_efficiency as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 18; @position = 27; initialized = true; @symbol_vardef = [advice_slow_down,18,27,43]; @symbol_type<0> = [ResourceId,18,47,57]; ]
+        var advice_slow_down as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 19; @position = 27; initialized = true; @symbol_vardef = [advice_maintain,19,27,42]; @symbol_type<0> = [ResourceId,19,46,56]; ]
+        var advice_maintain as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 20; @position = 27; initialized = true; @symbol_vardef = [no_pace,20,27,34]; @symbol_type<0> = [ResourceId,20,38,48]; ]
+        var no_pace as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 21; @position = 27; initialized = true; @symbol_vardef = [no_data,21,27,34]; @symbol_type<0> = [ResourceId,21,38,48]; ]
+        var no_data as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 22; @position = 27; initialized = true; @symbol_vardef = [advice_speed_up,22,27,42]; @symbol_type<0> = [ResourceId,22,46,56]; ]
+        var advice_speed_up as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 23; @position = 27; initialized = true; @symbol_vardef = [label_cadence,23,27,40]; @symbol_type<0> = [ResourceId,23,44,54]; ]
+        var label_cadence as ResourceId;
+        [ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 24; @position = 27; initialized = true; @symbol_vardef = [label_hr,24,27,35]; @symbol_type<0> = [ResourceId,24,39,49]; ]
+        var label_hr as ResourceId;
+    }
+}
+[ @file = "/Users/stevenbyington/Desktop/Zone2EfficiencyTrainer/bin/gen/006-B2604-00/source/Rez.mcgen"; @line = 1; ]
+<init> {
+}
